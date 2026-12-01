@@ -50,17 +50,23 @@ interface IParameterSet extends ArrayAccess, JsonSerializable {
      */
     public function addParameters( ?iterable $i_itParameters = null ) : void;
 
+
     public function empty() : bool;
 
+
     public function get( string $i_stKey, mixed $i_xDefault = null ) : ?IParameter;
+
 
     /** @return list<string>|null */
     public function getAllowedKeys() : ?array;
 
+
     public function getEx( string $i_stKey ) : IParameter;
+
 
     /** @return list<string> */
     public function getIgnoredKeys() : array;
+
 
     /**
      * @return array<int|string, string|list<string>> All values, de-parameterized.
@@ -69,9 +75,12 @@ interface IParameterSet extends ArrayAccess, JsonSerializable {
      */
     public function getValues() : array;
 
+
     /** @param string ...$i_rstKeys */
     public function has( string ...$i_rstKeys ) : bool;
 
+
+    /** @return Generator<string, IParameter> */
     public function iter() : Generator;
 
 
