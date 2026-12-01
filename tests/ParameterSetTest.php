@@ -127,11 +127,31 @@ final class ParameterSetTest extends TestCase {
     }
 
 
+    public function testGetForAllowedNumericKey() : void {
+        $set = new ParameterSet( [ 123 => 'foo' ], [], [ 123 ] );
+        self::assertSame( 'foo', $set->get( '123' )->asString() );
+        $set = new ParameterSet( [ 123 => 'foo' ], [], [ '123' ] );
+        self::assertSame( 'foo', $set->get( '123' )->asString() );
+        $set = new ParameterSet( [ '123' => 'foo' ], [], [ 123 ] );
+        self::assertSame( 'foo', $set->get( '123' )->asString() );
+        $set = new ParameterSet( [ '123' => 'foo' ], [], [ '123' ] );
+        self::assertSame( 'foo', $set->get( '123' )->asString() );
+    }
+
+
     public function testGetForDisallowedKey() : void {
         $set = new ParameterSet( [ 'foo' => 'bar', 'quux' => 'corge' ], [ 'baz' => 'qux' ], [ 'foo', 'baz' ] );
         self::assertNull( $set->get( 'quux' ) );
         self::assertSame( 'grault', $set->get( 'quux', new Parameter( 'grault' ) )->asString() );
         self::assertSame( 'grault', $set->get( 'quux', 'grault' )->asString() );
+    }
+
+
+    public function testGetForNumericKey() : void {
+        $set = new ParameterSet( [ 123 => 'foo' ] );
+        self::assertSame( 'foo', $set->get( '123' )->asString() );
+        $set = new ParameterSet( [ '123' => 'foo' ] );
+        self::assertSame( 'foo', $set->get( '123' )->asString() );
     }
 
 
@@ -233,6 +253,9 @@ final class ParameterSetTest extends TestCase {
 
         $set = new ParameterSet( [ 'foo' => 'bar' ], [ 'baz' => 'qux' ], [ 'quux' ] );
         self::assertSame( [], $set->listKeys() );
+
+        $set = new ParameterSet( [ 1 => 'foo', 'bar' => 'baz' ], [ 2 => 'qux', 'quux' => 'corge' ] );
+        self::assertSame( [ '1', 'bar', '2', 'quux' ], $set->listKeys() );
 
     }
 
