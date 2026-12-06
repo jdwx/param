@@ -6,6 +6,7 @@ declare( strict_types = 1 );
 
 use JDWX\Param\IParameter;
 use JDWX\Param\Parameter;
+use JDWX\Param\ParameterTypeError;
 use JDWX\Param\ParseException;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
@@ -33,7 +34,7 @@ final class ParameterTest extends TestCase {
         self::assertNull( $x->asArrayOrNull() );
 
         $x = self::p( 'foo' );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asArrayOrNull();
 
     }
@@ -47,7 +48,7 @@ final class ParameterTest extends TestCase {
         self::assertSame( 'foo', $x->asArrayOrString() );
 
         $x = self::p( null );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asArrayOrString();
     }
 
@@ -56,7 +57,7 @@ final class ParameterTest extends TestCase {
         $x = self::p( [ 'foo', [ 'bar', self::p( 'baz' ), self::p( [ 'qux', self::p( 'quux' ) ] ) ] ] );
         self::assertSame( [ 'foo', [ 'bar', 'baz', [ 'qux', 'quux' ] ] ], $x->asArrayRecursive() );
 
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         self::p( 'foo' )->asArrayRecursive();
     }
 
@@ -69,7 +70,7 @@ final class ParameterTest extends TestCase {
         self::assertNull( $x->asArrayRecursiveOrNull() );
 
         $x = self::p( 'foo' );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asArrayRecursiveOrNull();
     }
 
@@ -82,7 +83,7 @@ final class ParameterTest extends TestCase {
         self::assertSame( 'foo', $x->asArrayRecursiveOrString() );
 
         $x = self::p( null );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asArrayRecursiveOrString();
     }
 
@@ -95,14 +96,14 @@ final class ParameterTest extends TestCase {
 
     public function testAsArrayWithNull() : void {
         $x = self::p( null );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asArray();
     }
 
 
     public function testAsArrayWithString() : void {
         $x = self::p( '5' );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asArray();
     }
 
@@ -164,14 +165,14 @@ final class ParameterTest extends TestCase {
 
     public function testAsConstantForArray() : void {
         $x = self::p( [ 'foo', 'bar' ] );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asConstant( 'foo' );
     }
 
 
     public function testAsConstantForNull() : void {
         $x = self::p( null );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asConstant( 'foo' );
     }
 
@@ -420,14 +421,14 @@ final class ParameterTest extends TestCase {
 
     public function testAsFloatForArray() : void {
         $x = self::p( [ 'foo', 'bar' ] );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asFloat();
     }
 
 
     public function testAsFloatForNull() : void {
         $x = self::p( null );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asFloat();
     }
 
@@ -490,14 +491,14 @@ final class ParameterTest extends TestCase {
 
     public function testAsFloatOrEmptyForArray() : void {
         $x = self::p( [ 'foo', 'bar' ] );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asFloatOrEmpty();
     }
 
 
     public function testAsFloatOrEmptyForNull() : void {
         $x = self::p( null );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asFloatOrEmpty();
     }
 
@@ -1141,7 +1142,7 @@ final class ParameterTest extends TestCase {
         /** @phpstan-ignore staticMethod.alreadyNarrowedType */
         self::assertIsString( $x->asString() );
         self::assertSame( '5', $x->asString() );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x = self::p( [ 'foo', 'bar' ] );
         $x->asString();
     }
@@ -1411,7 +1412,7 @@ final class ParameterTest extends TestCase {
         self::assertFalse( $x->offsetExists( 0 ) );
 
         $x = self::p( 'foo' );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->has( 0 );
     }
 
@@ -1678,7 +1679,7 @@ final class ParameterTest extends TestCase {
 
     public function testOffsetGetWithString() : void {
         $x = self::p( 'foo' );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $y = $x[ 0 ];
         unset( $y );
     }
@@ -1742,7 +1743,7 @@ final class ParameterTest extends TestCase {
 
     public function testRoundedFloatOrEmptyForNull() : void {
         $x = self::p( null );
-        $this->expectException( TypeError::class );
+        $this->expectException( ParameterTypeError::class );
         $x->asRoundedFloatOrEmpty();
     }
 
