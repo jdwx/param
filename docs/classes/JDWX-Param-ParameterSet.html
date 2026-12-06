@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,7 +19,6 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
-        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -53,8 +52,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category -namespaces">
+<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/jdwx.html" class="">JDWX</a>
@@ -67,7 +66,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category -packages">
+                <section class="phpdocumentor-sidebar__category">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/Application.html" class="">Application</a>
@@ -75,22 +74,21 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category -reports">
+    <section class="phpdocumentor-sidebar__category">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category -indices">
+    <section class="phpdocumentor-sidebar__category">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -nine phpdocumentor-content">
-                                <section>
-                                        <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -eight phpdocumentor-content">
+                    <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/jdwx.html">JDWX</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/jdwx-param.html">Param</a></li>
     </ul>
@@ -109,24 +107,18 @@
     
             <span class="phpdocumentor-element__implements">
             implements
-                            <a href="classes/JDWX-Param-IParameterSet.html"><abbr title="\JDWX\Param\IParameterSet">IParameterSet</abbr></a>                    </span>
+                            <a href="classes/JDWX-Param-IParameterSet.html"><abbr title="\JDWX\Param\IParameterSet">IParameterSet</abbr></a>,                             <abbr title="\Countable">Countable</abbr>                    </span>
     
     </h2>
-
-<div class="phpdocumentor-label-line">
-
-
-</div>
 
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">24</span>
+    <span class="phpdocumentor-element-found-in__line">25</span>
 
     </aside>
 
             <p class="phpdocumentor-summary">A collection of named parameters with support for defaults, allowed keys, and filtering.</p>
-
 
     <section class="phpdocumentor-description"><p>ParameterSet provides a type-safe way to manage collections of parameters,
 commonly used for handling web request data, configuration options, or database query results.
@@ -138,281 +130,281 @@ It supports default values, key filtering, and various subset operations.</p>
 
 
 
+<h3 id="interfaces_class_traits">
+    Interfaces, Classes, Traits and Enums
+    <a href="#interfaces_class_traits" class="headerlink"><i class="fas fa-link"></i></a>
+</h3>
+
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/JDWX-Param-IParameterSet.html"><abbr title="\JDWX\Param\IParameterSet">IParameterSet</abbr></a></dt>
+        <dd></dd>
+            <dt class="phpdocumentor-table-of-contents__entry -interface"><abbr title="\Countable">Countable</abbr></dt>
+        <dd></dd>
+    
+    
+    
+    </dl>
+
 
 <h3 id="toc">
     Table of Contents
-    <a href="classes/JDWX-Param-ParameterSet.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
-
+    <a href="#toc" class="headerlink"><i class="fas fa-link"></i></a>
 </h3>
 
-
-
-    <h4 id="toc-interfaces">
-        Interfaces
-        <a href="classes/JDWX-Param-ParameterSet.html#toc-interfaces" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h4>
-    <dl class="phpdocumentor-table-of-contents">
-                    <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/JDWX-Param-IParameterSet.html"><abbr title="\JDWX\Param\IParameterSet">IParameterSet</abbr></a></dt>    </dl>
-
-
-
-
-
-
-<h4 id="toc-properties">
-    Properties
-    <a href="classes/JDWX-Param-ParameterSet.html#toc-properties" class="headerlink"><i class="fas fa-link"></i></a>
-
-</h4>
 <dl class="phpdocumentor-table-of-contents">
-            <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#property_bMutable">$bMutable</a>
+                    <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a href="classes/JDWX-Param-ParameterSet.html#property_bMutable">$bMutable</a>
     <span>
                         &nbsp;: bool            </span>
 </dt>
 <dd>Whether this parameter set can be modified after creation.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#property_mapDefaults">$mapDefaults</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#property_mapDefaults">$mapDefaults</a>
     <span>
-                        &nbsp;: <abbr title="\Ds\Map">Map</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;            </span>
+                        &nbsp;: <abbr title="\Ds\Map">Map</abbr>            </span>
 </dt>
 <dd>Map of parameter keys to their default values.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#property_mapParameters">$mapParameters</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#property_mapParameters">$mapParameters</a>
     <span>
-                        &nbsp;: <abbr title="\Ds\Map">Map</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;            </span>
+                        &nbsp;: <abbr title="\Ds\Map">Map</abbr>            </span>
 </dt>
 <dd>Map of parameter keys to their values.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#property_setAllowedKeys">$setAllowedKeys</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#property_setAllowedKeys">$setAllowedKeys</a>
     <span>
-                        &nbsp;: <abbr title="\Ds\Set">Set</abbr>&lt;string|int, string&gt;            </span>
+                        &nbsp;: <abbr title="\Ds\Set">Set</abbr>            </span>
 </dt>
 <dd>Set of keys that are allowed in this parameter set.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#property_setIgnoredKeys">$setIgnoredKeys</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#property_setIgnoredKeys">$setIgnoredKeys</a>
     <span>
-                        &nbsp;: <abbr title="\Ds\Set">Set</abbr>&lt;string|int, string&gt;            </span>
+                        &nbsp;: <abbr title="\Ds\Set">Set</abbr>            </span>
 </dt>
 <dd>Set of keys that were ignored due to not being in the allowed keys.</dd>
 
-    </dl>
-
-<h4 id="toc-methods">
-    Methods
-    <a href="classes/JDWX-Param-ParameterSet.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
-
-</h4>
-<dl class="phpdocumentor-table-of-contents">
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method___construct">__construct()</a>
+                <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-ParameterSet.html#method___construct">__construct()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Creates a new ParameterSet with optional initial parameters, defaults, and allowed keys.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKey">addAllowedKey()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKey">addAllowedKey()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Adds a key to the set of allowed keys.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKeys">addAllowedKeys()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKeys">addAllowedKeys()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Adds multiple keys to the set of allowed keys.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_addDefault">addDefault()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_addDefault">addDefault()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Adds a default value for a key (throws exception if default already exists).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_addDefaults">addDefaults()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_addDefaults">addDefaults()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Adds multiple default values (throws exception if any defaults already exist).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_addParameter">addParameter()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_addParameter">addParameter()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Adds a parameter value (throws exception if parameter already exists).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_addParameters">addParameters()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_addParameters">addParameters()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Adds multiple parameters (throws exception if any parameters already exist).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_get">get()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_count">count()</a>
+    <span>
+                                &nbsp;: int    </span>
+</dt>
+<dd></dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-ParameterSet.html#method_empty">empty()</a>
+    <span>
+                                &nbsp;: bool    </span>
+</dt>
+<dd></dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-ParameterSet.html#method_get">get()</a>
     <span>
                                 &nbsp;: <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null    </span>
 </dt>
 <dd>Gets a parameter by key, falling back to defaults and then the provided default.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_getAllowedKeys">getAllowedKeys()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_getAllowedKeys">getAllowedKeys()</a>
     <span>
                                 &nbsp;: array&lt;int, string&gt;|null    </span>
 </dt>
 <dd>Returns the list of allowed keys, or null if all keys are allowed.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_getEx">getEx()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_getEx">getEx()</a>
     <span>
                                 &nbsp;: <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>    </span>
 </dt>
 <dd>Gets a parameter by key, throwing an exception if not found.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_getIgnoredKeys">getIgnoredKeys()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_getIgnoredKeys">getIgnoredKeys()</a>
     <span>
                                 &nbsp;: array&lt;int, string&gt;    </span>
 </dt>
 <dd>Returns the list of keys that were ignored due to not being in allowed keys.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_getValues">getValues()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_getValues">getValues()</a>
     <span>
-                                &nbsp;: array&lt;int|string, array&lt;string|int, mixed&gt;|string|null&gt;    </span>
+                                &nbsp;: array&lt;int|string, array|string|null&gt;    </span>
 </dt>
 <dd>Returns all parameter values as an associative array.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_has">has()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_has">has()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Checks if all specified keys exist (either as parameters or defaults).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_iter">iter()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_iter">iter()</a>
     <span>
                                 &nbsp;: <abbr title="\Generator">Generator</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;    </span>
 </dt>
 <dd>Returns a generator that yields all key-parameter pairs.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_jsonSerialize">jsonSerialize()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_jsonSerialize">jsonSerialize()</a>
     <span>
-                                &nbsp;: array&lt;int|string, array&lt;string|int, mixed&gt;|bool|float|int|string|null&gt;    </span>
+                                &nbsp;: array&lt;int|string, array|bool|float|int|string|null&gt;    </span>
 </dt>
 <dd>Returns the parameter set as an array suitable for JSON serialization.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_listKeys">listKeys()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_listKeys">listKeys()</a>
     <span>
                                 &nbsp;: array&lt;int, string&gt;    </span>
 </dt>
 <dd>Returns a list of all available keys (parameters + defaults, filtered by allowed keys).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_offsetExists">offsetExists()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_offsetExists">offsetExists()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Checks whether an offset exists (ArrayAccess interface).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_offsetGet">offsetGet()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_offsetGet">offsetGet()</a>
     <span>
                                 &nbsp;: <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>    </span>
 </dt>
 <dd>Returns the parameter at the specified offset (ArrayAccess interface).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_offsetSet">offsetSet()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_offsetSet">offsetSet()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Sets the parameter at the specified offset (ArrayAccess interface).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_offsetUnset">offsetUnset()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_offsetUnset">offsetUnset()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Unsets the parameter at the specified offset (ArrayAccess interface).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_setDefault">setDefault()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_setDefault">setDefault()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Sets or updates a default value for a key.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_setMutable">setMutable()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_setMutable">setMutable()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Sets the mutability state of this parameter set.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_setParameter">setParameter()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_setParameter">setParameter()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Sets or updates a parameter value.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeyPrefix">subsetByKeyPrefix()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeyPrefix">subsetByKeyPrefix()</a>
     <span>
                                 &nbsp;: static    </span>
 </dt>
 <dd>Creates a subset containing only parameters with keys that start with the given prefix.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeys">subsetByKeys()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeys">subsetByKeys()</a>
     <span>
                                 &nbsp;: static    </span>
 </dt>
 <dd>Creates a subset containing only parameters whose keys match the filter function.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_subsetByRegExp">subsetByRegExp()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_subsetByRegExp">subsetByRegExp()</a>
     <span>
                                 &nbsp;: static    </span>
 </dt>
 <dd>Creates a subset containing only parameters with keys that match the regular expression.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_testKeys">testKeys()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_testKeys">testKeys()</a>
     <span>
                                 &nbsp;: array&lt;int, string&gt;    </span>
 </dt>
 <dd>Returns which of the specified keys actually exist in this parameter set.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_unset">unset()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_unset">unset()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Removes parameters (and optionally their defaults) from the set.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -private">
-    <a class="" href="classes/JDWX-Param-ParameterSet.html#method_isKeyAllowed">isKeyAllowed()</a>
+    <a href="classes/JDWX-Param-ParameterSet.html#method_isKeyAllowed">isKeyAllowed()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Checks if a key is allowed based on the allowed keys set.</dd>
 
-    </dl>
+        </dl>
 
 
 
@@ -423,45 +415,53 @@ It supports default values, key filtering, and various subset operations.</p>
         <h3 class="phpdocumentor-elements__header" id="properties">
             Properties
             <a href="classes/JDWX-Param-ParameterSet.html#properties" class="headerlink"><i class="fas fa-link"></i></a>
-
         </h3>
                     <article
         class="
             phpdocumentor-element
             -property
             -private
-                                                                    "
+                                                        "
 >
     <h4 class="phpdocumentor-element__name" id="property_bMutable">
         $bMutable
         <a href="classes/JDWX-Param-ParameterSet.html#property_bMutable" class="headerlink"><i class="fas fa-link"></i></a>
-
         <span class="phpdocumentor-element__modifiers">
-                                            </span>
+                                </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">55</span>
+    <span class="phpdocumentor-element-found-in__line">57</span>
 
     </aside>
 
         <p class="phpdocumentor-summary">Whether this parameter set can be modified after creation.</p>
 
-    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-        <span class="phpdocumentor-signature__visibility">private</span>
-            <span class="phpdocumentor-signature__type">bool</span>
+    <span class="phpdocumentor-signature__visibility">private</span>
+        <span class="phpdocumentor-signature__type">bool</span>
     <span class="phpdocumentor-signature__name">$bMutable</span>
-     = <span class="phpdocumentor-signature__default-value">false</span></code>
+     = <span class="phpdocumentor-signature__default-value">true</span></code>
 
     
     
     
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">noinspection</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                                
+                                                 <section class="phpdocumentor-description"><p>PhpUnusedFieldDefaultValueInspection It bloody isn't.</p>
+</section>
 
-    
-
-    
+                                    </dd>
+                        </dl>
 
 </article>
                     <article
@@ -469,28 +469,26 @@ It supports default values, key filtering, and various subset operations.</p>
             phpdocumentor-element
             -property
             -private
-                                                                    "
+                                                        "
 >
     <h4 class="phpdocumentor-element__name" id="property_mapDefaults">
         $mapDefaults
         <a href="classes/JDWX-Param-ParameterSet.html#property_mapDefaults" class="headerlink"><i class="fas fa-link"></i></a>
-
         <span class="phpdocumentor-element__modifiers">
-                                            </span>
+                                </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">37</span>
+    <span class="phpdocumentor-element-found-in__line">38</span>
 
     </aside>
 
         <p class="phpdocumentor-summary">Map of parameter keys to their default values.</p>
 
-    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-        <span class="phpdocumentor-signature__visibility">private</span>
-            <span class="phpdocumentor-signature__type"><abbr title="\Ds\Map">Map</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;</span>
+    <span class="phpdocumentor-signature__visibility">private</span>
+        <span class="phpdocumentor-signature__type"><abbr title="\Ds\Map">Map</abbr></span>
     <span class="phpdocumentor-signature__name">$mapDefaults</span>
     </code>
 
@@ -498,38 +496,32 @@ It supports default values, key filtering, and various subset operations.</p>
     
     
 
-    
-
-    
-
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -private
-                                                                    "
+                                                        "
 >
     <h4 class="phpdocumentor-element__name" id="property_mapParameters">
         $mapParameters
         <a href="classes/JDWX-Param-ParameterSet.html#property_mapParameters" class="headerlink"><i class="fas fa-link"></i></a>
-
         <span class="phpdocumentor-element__modifiers">
-                                            </span>
+                                </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">31</span>
+    <span class="phpdocumentor-element-found-in__line">32</span>
 
     </aside>
 
         <p class="phpdocumentor-summary">Map of parameter keys to their values.</p>
 
-    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-        <span class="phpdocumentor-signature__visibility">private</span>
-            <span class="phpdocumentor-signature__type"><abbr title="\Ds\Map">Map</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;</span>
+    <span class="phpdocumentor-signature__visibility">private</span>
+        <span class="phpdocumentor-signature__type"><abbr title="\Ds\Map">Map</abbr></span>
     <span class="phpdocumentor-signature__name">$mapParameters</span>
     </code>
 
@@ -537,38 +529,32 @@ It supports default values, key filtering, and various subset operations.</p>
     
     
 
-    
-
-    
-
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -private
-                                                                    "
+                                                        "
 >
     <h4 class="phpdocumentor-element__name" id="property_setAllowedKeys">
         $setAllowedKeys
         <a href="classes/JDWX-Param-ParameterSet.html#property_setAllowedKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
         <span class="phpdocumentor-element__modifiers">
-                                            </span>
+                                </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">43</span>
+    <span class="phpdocumentor-element-found-in__line">44</span>
 
     </aside>
 
         <p class="phpdocumentor-summary">Set of keys that are allowed in this parameter set.</p>
 
-    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-        <span class="phpdocumentor-signature__visibility">private</span>
-            <span class="phpdocumentor-signature__type"><abbr title="\Ds\Set">Set</abbr>&lt;string|int, string&gt;</span>
+    <span class="phpdocumentor-signature__visibility">private</span>
+        <span class="phpdocumentor-signature__type"><abbr title="\Ds\Set">Set</abbr></span>
     <span class="phpdocumentor-signature__name">$setAllowedKeys</span>
     </code>
 
@@ -576,47 +562,37 @@ It supports default values, key filtering, and various subset operations.</p>
     
     
 
-    
-
-    
-
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -private
-                                                                    "
+                                                        "
 >
     <h4 class="phpdocumentor-element__name" id="property_setIgnoredKeys">
         $setIgnoredKeys
         <a href="classes/JDWX-Param-ParameterSet.html#property_setIgnoredKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
         <span class="phpdocumentor-element__modifiers">
-                                            </span>
+                                </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">49</span>
+    <span class="phpdocumentor-element-found-in__line">50</span>
 
     </aside>
 
         <p class="phpdocumentor-summary">Set of keys that were ignored due to not being in the allowed keys.</p>
 
-    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-        <span class="phpdocumentor-signature__visibility">private</span>
-            <span class="phpdocumentor-signature__type"><abbr title="\Ds\Set">Set</abbr>&lt;string|int, string&gt;</span>
+    <span class="phpdocumentor-signature__visibility">private</span>
+        <span class="phpdocumentor-signature__type"><abbr title="\Ds\Set">Set</abbr></span>
     <span class="phpdocumentor-signature__name">$setIgnoredKeys</span>
     </code>
 
     
     
-    
-
-    
-
     
 
 </article>
@@ -626,7 +602,6 @@ It supports default values, key filtering, and various subset operations.</p>
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
             <a href="classes/JDWX-Param-ParameterSet.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
-
         </h3>
                     <article
         class="phpdocumentor-element
@@ -637,12 +612,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method___construct">
         __construct()
         <a href="classes/JDWX-Param-ParameterSet.html#method___construct" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">66</span>
+    <span class="phpdocumentor-element-found-in__line">68</span>
 
     </aside>
 
@@ -650,17 +624,14 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;int, string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itParameters</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;int, string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itDefaults</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">iterable&lt;string|int, int|string&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itAllowedKeys</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, list<string|\JDWX\Param\IParameter>|string|\JDWX\Param\IParameter&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itParameters</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, list<string|\JDWX\Param\IParameter>|string|\JDWX\Param\IParameter&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itDefaults</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">iteratable&lt;string|int, int|string&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itAllowedKeys</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_itParameters</span>
-                : <span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;int, string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|null</span>
+                : <span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, list<string|\JDWX\Param\IParameter>|string|\JDWX\Param\IParameter&gt;|null</span>
                  = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Initial parameters</p>
@@ -669,7 +640,7 @@ It supports default values, key filtering, and various subset operations.</p>
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_itDefaults</span>
-                : <span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;int, string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;|null</span>
+                : <span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, list<string|\JDWX\Param\IParameter>|string|\JDWX\Param\IParameter&gt;|null</span>
                  = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Default values</p>
@@ -678,7 +649,7 @@ It supports default values, key filtering, and various subset operations.</p>
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_itAllowedKeys</span>
-                : <span class="phpdocumentor-signature__argument__return-type">iterable&lt;string|int, int|string&gt;|null</span>
+                : <span class="phpdocumentor-signature__argument__return-type">iteratable&lt;string|int, int|string&gt;|null</span>
                  = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Keys that are allowed (null means all keys allowed)</p>
@@ -690,8 +661,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method___construct#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -703,10 +673,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">mixed</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -718,12 +690,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_addAllowedKey">
         addAllowedKey()
         <a href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKey" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">84</span>
+    <span class="phpdocumentor-element-found-in__line">87</span>
 
     </aside>
 
@@ -733,9 +704,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">addAllowedKey</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -752,8 +720,10 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -765,12 +735,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_addAllowedKeys">
         addAllowedKeys()
         <a href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">96</span>
+    <span class="phpdocumentor-element-found-in__line">99</span>
 
     </aside>
 
@@ -778,17 +747,14 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">addAllowedKeys</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iterable&lt;string|int, int|string&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itAllowedKeys</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">addAllowedKeys</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iteratable&lt;string|int, int|string&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itAllowedKeys</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_itAllowedKeys</span>
-                : <span class="phpdocumentor-signature__argument__return-type">iterable&lt;string|int, int|string&gt;|null</span>
+                : <span class="phpdocumentor-signature__argument__return-type">iteratable&lt;string|int, int|string&gt;|null</span>
                  = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The keys to allow</p>
@@ -800,8 +766,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKeys#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -813,10 +778,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -828,12 +795,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_addDefault">
         addDefault()
         <a href="classes/JDWX-Param-ParameterSet.html#method_addDefault" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">114</span>
+    <span class="phpdocumentor-element-found-in__line">117</span>
 
     </aside>
 
@@ -843,9 +809,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">addDefault</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_xValue</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -872,8 +835,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_addDefault#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -886,10 +848,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -901,12 +865,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_addDefaults">
         addDefaults()
         <a href="classes/JDWX-Param-ParameterSet.html#method_addDefaults" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">130</span>
+    <span class="phpdocumentor-element-found-in__line">133</span>
 
     </aside>
 
@@ -914,17 +877,14 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">addDefaults</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itDefaults</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">addDefaults</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, array|string|\JDWX\Param\IParameter|null&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itDefaults</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_itDefaults</span>
-                : <span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&gt;|null</span>
+                : <span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, array|string|\JDWX\Param\IParameter|null&gt;|null</span>
                  = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The defaults to add</p>
@@ -936,8 +896,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_addDefaults#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -959,10 +918,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -974,12 +935,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_addParameter">
         addParameter()
         <a href="classes/JDWX-Param-ParameterSet.html#method_addParameter" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">148</span>
+    <span class="phpdocumentor-element-found-in__line">151</span>
 
     </aside>
 
@@ -989,9 +949,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">addParameter</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_xValue</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1018,8 +975,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_addParameter#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1032,10 +988,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -1047,12 +1005,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_addParameters">
         addParameters()
         <a href="classes/JDWX-Param-ParameterSet.html#method_addParameters" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">164</span>
+    <span class="phpdocumentor-element-found-in__line">167</span>
 
     </aside>
 
@@ -1060,17 +1017,14 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">addParameters</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itParameters</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">addParameters</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, array|string|\JDWX\Param\IParameter|null&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_itParameters</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_itParameters</span>
-                : <span class="phpdocumentor-signature__argument__return-type">iterable&lt;int|string, array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&gt;|null</span>
+                : <span class="phpdocumentor-signature__argument__return-type">iteratable&lt;int|string, array|string|\JDWX\Param\IParameter|null&gt;|null</span>
                  = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The parameters to add</p>
@@ -1082,8 +1036,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_addParameters#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1105,10 +1058,78 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_count">
+        count()
+        <a href="classes/JDWX-Param-ParameterSet.html#method_count" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">177</span>
+
+    </aside>
 
     
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">count</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+        <section class="phpdocumentor-description"></section>
+
+    
+    
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+        
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_empty">
+        empty()
+        <a href="classes/JDWX-Param-ParameterSet.html#method_empty" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">182</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">empty</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+
+        <section class="phpdocumentor-description"></section>
+
+    
+    
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">bool</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -1120,12 +1141,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_get">
         get()
         <a href="classes/JDWX-Param-ParameterSet.html#method_get" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">181</span>
+    <span class="phpdocumentor-element-found-in__line">194</span>
 
     </aside>
 
@@ -1135,9 +1155,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">get</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_xDefault</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1163,17 +1180,13 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parameter, or null if not found and no default provided</p>
+    <span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parameter, or null if not found and no default provided</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1184,12 +1197,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_getAllowedKeys">
         getAllowedKeys()
         <a href="classes/JDWX-Param-ParameterSet.html#method_getAllowedKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">197</span>
+    <span class="phpdocumentor-element-found-in__line">210</span>
 
     </aside>
 
@@ -1199,24 +1211,17 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">getAllowedKeys</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;|null</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
     
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;|null</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The allowed keys, or null if no restrictions</p>
+    <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;|null</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The allowed keys, or null if no restrictions</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1227,12 +1232,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_getEx">
         getEx()
         <a href="classes/JDWX-Param-ParameterSet.html#method_getEx" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">209</span>
+    <span class="phpdocumentor-element-found-in__line">222</span>
 
     </aside>
 
@@ -1242,9 +1246,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">getEx</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a></span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1262,8 +1263,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_getEx#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1276,19 +1276,15 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a></span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parameter</p>
+    <span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a></span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parameter</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1299,12 +1295,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_getIgnoredKeys">
         getIgnoredKeys()
         <a href="classes/JDWX-Param-ParameterSet.html#method_getIgnoredKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">223</span>
+    <span class="phpdocumentor-element-found-in__line">236</span>
 
     </aside>
 
@@ -1314,24 +1309,17 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">getIgnoredKeys</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
     
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The ignored keys</p>
+    <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The ignored keys</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1342,12 +1330,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_getValues">
         getValues()
         <a href="classes/JDWX-Param-ParameterSet.html#method_getValues" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">235</span>
+    <span class="phpdocumentor-element-found-in__line">248</span>
 
     </aside>
 
@@ -1355,28 +1342,21 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">getValues</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int|string, array&lt;string|int, mixed&gt;|string|null&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">getValues</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int|string, array|string|null&gt;</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
         <section class="phpdocumentor-description"><p>Arrays are recursively unwrapped, other values are returned as-is.</p>
 </section>
 
     
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int|string, array&lt;string|int, mixed&gt;|string|null&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parameter values</p>
+    <span class="phpdocumentor-signature__response_type">array&lt;int|string, array|string|null&gt;</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parameter values</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1387,12 +1367,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_has">
         has()
         <a href="classes/JDWX-Param-ParameterSet.html#method_has" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">254</span>
+    <span class="phpdocumentor-element-found-in__line">267</span>
 
     </aside>
 
@@ -1402,9 +1381,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">has</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__variadic-operator">...</span><span class="phpdocumentor-signature__argument__name">$i_rstKeys</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1421,17 +1397,13 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">bool</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>True if all keys exist, false otherwise</p>
+    <span class="phpdocumentor-signature__response_type">bool</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>True if all keys exist, false otherwise</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1442,12 +1414,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_iter">
         iter()
         <a href="classes/JDWX-Param-ParameterSet.html#method_iter" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">276</span>
+    <span class="phpdocumentor-element-found-in__line">289</span>
 
     </aside>
 
@@ -1457,24 +1428,17 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">iter</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Generator">Generator</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
     
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type"><abbr title="\Generator">Generator</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>Generator yielding key =&gt; parameter pairs</p>
+    <span class="phpdocumentor-signature__response_type"><abbr title="\Generator">Generator</abbr>&lt;string, <a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>&gt;</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>Generator yielding key =&gt; parameter pairs</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1485,12 +1449,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_jsonSerialize">
         jsonSerialize()
         <a href="classes/JDWX-Param-ParameterSet.html#method_jsonSerialize" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">288</span>
+    <span class="phpdocumentor-element-found-in__line">301</span>
 
     </aside>
 
@@ -1498,26 +1461,19 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">jsonSerialize</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int|string, array&lt;string|int, mixed&gt;|bool|float|int|string|null&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">jsonSerialize</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int|string, array|bool|float|int|string|null&gt;</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
     
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int|string, array&lt;string|int, mixed&gt;|bool|float|int|string|null&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The JSON-serializable array</p>
+    <span class="phpdocumentor-signature__response_type">array&lt;int|string, array|bool|float|int|string|null&gt;</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The JSON-serializable array</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1528,12 +1484,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_listKeys">
         listKeys()
         <a href="classes/JDWX-Param-ParameterSet.html#method_listKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">303</span>
+    <span class="phpdocumentor-element-found-in__line">316</span>
 
     </aside>
 
@@ -1543,24 +1498,17 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">listKeys</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
     
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The available keys</p>
+    <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The available keys</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1571,12 +1519,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_offsetExists">
         offsetExists()
         <a href="classes/JDWX-Param-ParameterSet.html#method_offsetExists" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">325</span>
+    <span class="phpdocumentor-element-found-in__line">338</span>
 
     </aside>
 
@@ -1586,9 +1533,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">offsetExists</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$offset</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1605,17 +1549,13 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">bool</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>True if the offset(s) exist, false otherwise</p>
+    <span class="phpdocumentor-signature__response_type">bool</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>True if the offset(s) exist, false otherwise</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1626,12 +1566,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_offsetGet">
         offsetGet()
         <a href="classes/JDWX-Param-ParameterSet.html#method_offsetGet" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">343</span>
+    <span class="phpdocumentor-element-found-in__line">356</span>
 
     </aside>
 
@@ -1641,9 +1580,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">offsetGet</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$offset</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a></span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1661,8 +1597,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_offsetGet#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1675,19 +1610,15 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a></span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parameter at the specified offset</p>
+    <span class="phpdocumentor-signature__response_type"><a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a></span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parameter at the specified offset</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1698,12 +1629,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_offsetSet">
         offsetSet()
         <a href="classes/JDWX-Param-ParameterSet.html#method_offsetSet" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">359</span>
+    <span class="phpdocumentor-element-found-in__line">372</span>
 
     </aside>
 
@@ -1713,9 +1643,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">offsetSet</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$offset</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1742,8 +1669,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_offsetSet#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1756,10 +1682,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -1771,12 +1699,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_offsetUnset">
         offsetUnset()
         <a href="classes/JDWX-Param-ParameterSet.html#method_offsetUnset" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">375</span>
+    <span class="phpdocumentor-element-found-in__line">388</span>
 
     </aside>
 
@@ -1786,9 +1713,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">offsetUnset</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$offset</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1806,8 +1730,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_offsetUnset#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1830,10 +1753,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -1845,12 +1770,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_setDefault">
         setDefault()
         <a href="classes/JDWX-Param-ParameterSet.html#method_setDefault" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">391</span>
+    <span class="phpdocumentor-element-found-in__line">404</span>
 
     </aside>
 
@@ -1860,9 +1784,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">setDefault</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_xValue</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1889,8 +1810,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_setDefault#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1903,10 +1823,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -1918,12 +1840,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_setMutable">
         setMutable()
         <a href="classes/JDWX-Param-ParameterSet.html#method_setMutable" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">412</span>
+    <span class="phpdocumentor-element-found-in__line">425</span>
 
     </aside>
 
@@ -1933,9 +1854,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">setMutable</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bMutable</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1952,8 +1870,10 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -1965,12 +1885,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_setParameter">
         setParameter()
         <a href="classes/JDWX-Param-ParameterSet.html#method_setParameter" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">425</span>
+    <span class="phpdocumentor-element-found-in__line">438</span>
 
     </aside>
 
@@ -1980,9 +1899,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">setParameter</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|string|<a href="classes/JDWX-Param-IParameter.html"><abbr title="\JDWX\Param\IParameter">IParameter</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_xValue</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2009,8 +1925,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_setParameter#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2023,10 +1938,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -2038,12 +1955,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_subsetByKeyPrefix">
         subsetByKeyPrefix()
         <a href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeyPrefix" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">446</span>
+    <span class="phpdocumentor-element-found-in__line">459</span>
 
     </aside>
 
@@ -2053,9 +1969,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">subsetByKeyPrefix</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stPrefix</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">static</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2072,17 +1985,13 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">static</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>A new ParameterSet containing only matching parameters</p>
+    <span class="phpdocumentor-signature__response_type">static</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>A new ParameterSet containing only matching parameters</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2093,12 +2002,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_subsetByKeys">
         subsetByKeys()
         <a href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">457</span>
+    <span class="phpdocumentor-element-found-in__line">470</span>
 
     </aside>
 
@@ -2106,38 +2014,30 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">subsetByKeys</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">callable(string): bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fnFilter</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">static</span></code>
+                    <span class="phpdocumentor-signature__name">subsetByKeys</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">callable&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fnFilter</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">static</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_fnFilter</span>
-                : <span class="phpdocumentor-signature__argument__return-type">callable(string): bool</span>
+                : <span class="phpdocumentor-signature__argument__return-type">callable</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>Function that returns true for keys to include</p>
-</section>
+                    <section class="phpdocumentor-description"></section>
 
             </dd>
             </dl>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">static</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>A new ParameterSet containing only matching parameters</p>
+    <span class="phpdocumentor-signature__response_type">static</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>A new ParameterSet containing only matching parameters</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2148,12 +2048,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_subsetByRegExp">
         subsetByRegExp()
         <a href="classes/JDWX-Param-ParameterSet.html#method_subsetByRegExp" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">481</span>
+    <span class="phpdocumentor-element-found-in__line">495</span>
 
     </aside>
 
@@ -2163,9 +2062,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">subsetByRegExp</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_reFilter</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">static</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2182,17 +2078,13 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">static</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>A new ParameterSet containing only matching parameters</p>
+    <span class="phpdocumentor-signature__response_type">static</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>A new ParameterSet containing only matching parameters</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2203,12 +2095,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_testKeys">
         testKeys()
         <a href="classes/JDWX-Param-ParameterSet.html#method_testKeys" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">492</span>
+    <span class="phpdocumentor-element-found-in__line">506</span>
 
     </aside>
 
@@ -2218,9 +2109,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">testKeys</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__variadic-operator">...</span><span class="phpdocumentor-signature__argument__name">$i_rstKeys</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2237,17 +2125,13 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The keys that exist (subset of the input keys)</p>
+    <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The keys that exist (subset of the input keys)</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2258,12 +2142,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_unset">
         unset()
         <a href="classes/JDWX-Param-ParameterSet.html#method_unset" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">506</span>
+    <span class="phpdocumentor-element-found-in__line">520</span>
 
     </aside>
 
@@ -2271,17 +2154,14 @@ It supports default values, key filtering, and various subset operations.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">unset</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|iterable&lt;string|int, string&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_keys</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAlsoDropDefault</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">unset</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|iteratable&lt;string|int, string&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_keys</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAlsoDropDefault</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_keys</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|iterable&lt;string|int, string&gt;</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string|iteratable&lt;string|int, string&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The key(s) to remove</p>
@@ -2302,8 +2182,7 @@ It supports default values, key filtering, and various subset operations.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-ParameterSet.html#method_unset#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2325,10 +2204,12 @@ It supports default values, key filtering, and various subset operations.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">void</span>
+            &mdash;
+        
     
 </article>
                     <article
@@ -2340,12 +2221,11 @@ It supports default values, key filtering, and various subset operations.</p>
     <h4 class="phpdocumentor-element__name" id="method_isKeyAllowed">
         isKeyAllowed()
         <a href="classes/JDWX-Param-ParameterSet.html#method_isKeyAllowed" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/ParameterSet.php"><a href="files/src-parameterset.html"><abbr title="src/ParameterSet.php">ParameterSet.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">530</span>
+    <span class="phpdocumentor-element-found-in__line">544</span>
 
     </aside>
 
@@ -2355,9 +2235,6 @@ It supports default values, key filtering, and various subset operations.</p>
     <span class="phpdocumentor-signature__visibility">private</span>
                     <span class="phpdocumentor-signature__name">isKeyAllowed</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2374,179 +2251,80 @@ It supports default values, key filtering, and various subset operations.</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">bool</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>True if the key is allowed (or if no allowed keys are set), false otherwise</p>
+    <span class="phpdocumentor-signature__response_type">bool</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>True if the key is allowed (or if no allowed keys are set), false otherwise</p>
 </section>
 
-            </section>
-
+    
 </article>
             </section>
 
-        <div class="phpdocumentor-modal" id="source-view">
-    <div class="phpdocumentor-modal-bg" data-exit-button></div>
-    <div class="phpdocumentor-modal-container">
-        <div class="phpdocumentor-modal-content">
-            <pre style="max-height: 500px; overflow-y: scroll" data-src="files/src/ParameterSet.php.txt" class="language-php line-numbers linkable-line-numbers"></pre>
-        </div>
-        <button data-exit-button class="phpdocumentor-modal__close">&times;</button>
-    </div>
-</div>
-
+        
     <script type="text/javascript">
-        (function () {
-            function loadExternalCodeSnippet(el, url, line) {
-                Array.prototype.slice.call(el.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                    const src = url || pre.getAttribute('data-src').replace(/\\/g, '/');
-                    const language = 'php';
+        function loadExternalCodeSnippets(line) {
+            Array.prototype.slice.call(document.querySelectorAll('pre[data-src]')).forEach((pre) => {
+                var src = pre.getAttribute('data-src').replace( /\\/g, '/');
+                var extension = (src.match(/\.(\w+)$/) || [, ''])[1];
+                var language = 'php';
 
-                    const code = document.createElement('code');
-                    code.className = 'language-' + language;
-                    pre.textContent = '';
-                    pre.setAttribute('data-line', line)
-                    code.textContent = 'Loading…';
-                    pre.appendChild(code);
+                var code = document.createElement('code');
+                code.className = 'language-' + language;
 
-                    var xhr = new XMLHttpRequest();
+                pre.textContent = '';
 
-                    xhr.open('GET', src, true);
+                pre.setAttribute('data-line', line)
+                code.textContent = 'Loading…';
 
-                    xhr.onreadystatechange = function () {
-                        if (xhr.readyState !== 4) {
-                            return;
-                        }
+                pre.appendChild(code);
+
+                var xhr = new XMLHttpRequest();
+
+                xhr.open('GET', src, true);
+
+                xhr.onreadystatechange = function () {
+                    if (xhr.readyState == 4) {
 
                         if (xhr.status < 400 && xhr.responseText) {
                             code.textContent = xhr.responseText;
+
                             Prism.highlightElement(code);
-                            return;
                         }
-
-                        if (xhr.status === 404) {
-                            code.textContent = '✖ Error: File could not be found';
-                            return;
-                        }
-
-                        if (xhr.status >= 400) {
+                        else if (xhr.status >= 400) {
                             code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                            return;
                         }
-
-                        code.textContent = '✖ Error: An unknown error occurred';
-                    };
-
-                    xhr.send(null);
-                });
-            }
-
-            const modalButtons = document.querySelectorAll("[data-modal]");
-            const openedAsLocalFile = window.location.protocol === 'file:';
-            if (modalButtons.length > 0 && openedAsLocalFile) {
-                console.warn(
-                    'Viewing the source code is unavailable because you are opening this page from the file:// scheme; ' +
-                    'browsers block XHR requests when a page is opened this way'
-                );
-            }
-
-            modalButtons.forEach(function (trigger) {
-                if (openedAsLocalFile) {
-                    trigger.setAttribute("hidden", "hidden");
-                }
-
-                trigger.addEventListener("click", function (event) {
-                    event.preventDefault();
-                    const modal = document.getElementById(trigger.dataset.modal);
-                    if (!modal) {
-                        console.error(`Modal with id "${trigger.dataset.modal}" could not be found`);
-                        return;
+                        else {
+                            code.textContent = '✖ Error: File does not exist, is empty or trying to view from localhost';
+                        }
                     }
-                    modal.classList.add("phpdocumentor-modal__open");
+                };
 
-                    loadExternalCodeSnippet(modal, trigger.dataset.src || null, trigger.dataset.line)
-                    const exits = modal.querySelectorAll("[data-exit-button]");
-                    exits.forEach(function (exit) {
-                        exit.addEventListener("click", function (event) {
-                            event.preventDefault();
-                            modal.classList.remove("phpdocumentor-modal__open");
-                        });
+                xhr.send(null);
+            });
+        }
+
+        var modals = document.querySelectorAll("[data-modal]");
+
+        modals.forEach(function (trigger) {
+            trigger.addEventListener("click", function (event) {
+                //event.preventDefault();
+                const modal = document.getElementById(trigger.dataset.modal);
+                modal.classList.add("phpdocumentor-modal__open");
+                loadExternalCodeSnippets(trigger.dataset.line)
+                const exits = modal.querySelectorAll("[data-exit-button]");
+                exits.forEach(function (exit) {
+                    exit.addEventListener("click", function (event) {
+                        event.preventDefault();
+                        modal.classList.remove("phpdocumentor-modal__open");
                     });
                 });
             });
-        })();
+        });
     </script>
 
     </article>
-                                </section>
-                <section class="phpdocumentor-on-this-page__sidebar">
-                                
-    <section class="phpdocumentor-on-this-page__content">
-        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
-
-        <ul class="phpdocumentor-list -clean">
-            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
-            <li>
-                <ul class="phpdocumentor-list -clean">
-                                                            <li><a href="classes/JDWX-Param-ParameterSet.html#toc-properties">Properties</a></li>
-                                                            <li><a href="classes/JDWX-Param-ParameterSet.html#toc-methods">Methods</a></li>
-                                    </ul>
-            </li>
-            
-                            <li class="phpdocumentor-on-this-page-section__title">Properties</li>
-                <li>
-                    <ul class="phpdocumentor-list -clean">
-                                                    <li class=""><a href="classes/JDWX-Param-ParameterSet.html#property_bMutable">$bMutable</a></li>
-                                                    <li class=""><a href="classes/JDWX-Param-ParameterSet.html#property_mapDefaults">$mapDefaults</a></li>
-                                                    <li class=""><a href="classes/JDWX-Param-ParameterSet.html#property_mapParameters">$mapParameters</a></li>
-                                                    <li class=""><a href="classes/JDWX-Param-ParameterSet.html#property_setAllowedKeys">$setAllowedKeys</a></li>
-                                                    <li class=""><a href="classes/JDWX-Param-ParameterSet.html#property_setIgnoredKeys">$setIgnoredKeys</a></li>
-                                            </ul>
-                </li>
-            
-                        <li class="phpdocumentor-on-this-page-section__title">Methods</li>
-            <li>
-                <ul class="phpdocumentor-list -clean">
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method___construct">__construct()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKey">addAllowedKey()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_addAllowedKeys">addAllowedKeys()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_addDefault">addDefault()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_addDefaults">addDefaults()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_addParameter">addParameter()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_addParameters">addParameters()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_get">get()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_getAllowedKeys">getAllowedKeys()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_getEx">getEx()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_getIgnoredKeys">getIgnoredKeys()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_getValues">getValues()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_has">has()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_iter">iter()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_jsonSerialize">jsonSerialize()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_listKeys">listKeys()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_offsetExists">offsetExists()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_offsetGet">offsetGet()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_offsetSet">offsetSet()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_offsetUnset">offsetUnset()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_setDefault">setDefault()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_setMutable">setMutable()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_setParameter">setParameter()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeyPrefix">subsetByKeyPrefix()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_subsetByKeys">subsetByKeys()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_subsetByRegExp">subsetByRegExp()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_testKeys">testKeys()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_unset">unset()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-ParameterSet.html#method_isKeyAllowed">isKeyAllowed()</a></li>
-                                    </ul>
-            </li>
-                    </ul>
-    </section>
-
-                </section>
-                            </div>
-            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -2557,6 +2335,7 @@ It supports default values, key filtering, and various subset operations.</p>
         </section>
     </section>
 </section>
+            </div>
         </div>
         <a href="classes/JDWX-Param-ParameterSet.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 

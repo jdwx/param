@@ -621,6 +621,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/JDWX-Param-IParameterSet.html#method_addParameters"
         },                {
+            "fqsen": "\\JDWX\\Param\\IParameterSet\u003A\u003Aempty\u0028\u0029",
+            "name": "empty",
+            "summary": "",
+            "url": "classes/JDWX-Param-IParameterSet.html#method_empty"
+        },                {
             "fqsen": "\\JDWX\\Param\\IParameterSet\u003A\u003Aget\u0028\u0029",
             "name": "get",
             "summary": "",
@@ -736,10 +741,15 @@ Search.appendIndex(
             "summary": "Freezes\u0020this\u0020parameter,\u0020making\u0020it\u0020permanently\u0020immutable.",
             "url": "classes/JDWX-Param-MutableParameter.html#method_freeze"
         },                {
-            "fqsen": "\\JDWX\\Param\\MutableParameter\u003A\u003Anew\u0028\u0029",
-            "name": "new",
-            "summary": "Creates\u0020a\u0020new\u0020mutable\u0020parameter\u0020with\u0020the\u0020specified\u0020value.",
-            "url": "classes/JDWX-Param-MutableParameter.html#method_new"
+            "fqsen": "\\JDWX\\Param\\MutableParameter\u003A\u003AoffsetSet\u0028\u0029",
+            "name": "offsetSet",
+            "summary": "Sets\u0020the\u0020value\u0020at\u0020the\u0020specified\u0020offset\u0020\u0028ArrayAccess\u0020interface\u0029.",
+            "url": "classes/JDWX-Param-MutableParameter.html#method_offsetSet"
+        },                {
+            "fqsen": "\\JDWX\\Param\\MutableParameter\u003A\u003AoffsetUnset\u0028\u0029",
+            "name": "offsetUnset",
+            "summary": "Unsets\u0020the\u0020value\u0020at\u0020the\u0020specified\u0020offset\u0020\u0028ArrayAccess\u0020interface\u0029.",
+            "url": "classes/JDWX-Param-MutableParameter.html#method_offsetUnset"
         },                {
             "fqsen": "\\JDWX\\Param\\MutableParameter\u003A\u003Aset\u0028\u0029",
             "name": "set",
@@ -748,7 +758,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\JDWX\\Param\\Parameter",
             "name": "Parameter",
-            "summary": "Enable\u0020safe\u0020handling\u0020of\u0020untrusted\u0020data\u0020received\u0020as\u0020string,\u0020array,\u0020or\u0020null\u0020values.",
+            "summary": "Enable\u0020safe\u0020handling\u0020of\u0020untrusted\u0020values\u0020received\u0020as\u0020string,\u0020array,\u0020or\u0020null\u0020values.",
             "url": "classes/JDWX-Param-Parameter.html"
         },                {
             "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003A__construct\u0028\u0029",
@@ -783,7 +793,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003AasArrayOrString\u0028\u0029",
             "name": "asArrayOrString",
-            "summary": "Returns\u0020the\u0020parameter\u0020as\u0020either\u0020an\u0020array\u0020or\u0020string.",
+            "summary": "Returns\u0020the\u0020parameter\u0020as\u0020either\u0020an\u0020array\u0020or\u0020string.\u0020If\u0020it\u0020is\u0020an\u0020array,\nthis\u0020\u002Adoes\u0020not\u002A\u0020unwrap\u0020nested\u0020IParameter\u0020objects.\u0020\u0028See\u0020asArrayRecursive\u0029.",
             "url": "classes/JDWX-Param-Parameter.html#method_asArrayOrString"
         },                {
             "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003AasArrayRecursive\u0028\u0029",
@@ -1401,6 +1411,16 @@ Search.appendIndex(
             "summary": "Sets\u0020the\u0020value\u0020of\u0020this\u0020parameter.",
             "url": "classes/JDWX-Param-Parameter.html#method__set"
         },                {
+            "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003A_setKey\u0028\u0029",
+            "name": "_setKey",
+            "summary": "Sets\u0020the\u0020value\u0020of\u0020an\u0020array\u0020key\u0020under\u0020this\u0020parameter\u0020\u0028parameter\u0020must\nbe\u0020an\u0020array\u0029",
+            "url": "classes/JDWX-Param-Parameter.html#method__setKey"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003A_unsetKey\u0028\u0029",
+            "name": "_unsetKey",
+            "summary": "Clears\u0020the\u0020value\u0020of\u0020an\u0020array\u0020key\u0020under\u0020this\u0020parameter\u0020\u0028parameter\u0020must\nbe\u0020an\u0020array\u0029",
+            "url": "classes/JDWX-Param-Parameter.html#method__unsetKey"
+        },                {
             "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003AcheckArray\u0028\u0029",
             "name": "checkArray",
             "summary": "Validates\u0020that\u0020this\u0020parameter\u0020contains\u0020an\u0020array\u0020value.",
@@ -1433,7 +1453,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003A\u0024xValue",
             "name": "xValue",
-            "summary": "The\u0020encapsulated\u0020value\u0020\u002D\u0020can\u0020be\u0020a\u0020string,\u0020array,\u0020or\u0020null.",
+            "summary": "The\u0020encapsulated\u0020value.",
             "url": "classes/JDWX-Param-Parameter.html#property_xValue"
         },                {
             "fqsen": "\\JDWX\\Param\\Parameter\u003A\u003A\u0024bAllowNull",
@@ -1485,6 +1505,16 @@ Search.appendIndex(
             "name": "addParameters",
             "summary": "Adds\u0020multiple\u0020parameters\u0020\u0028throws\u0020exception\u0020if\u0020any\u0020parameters\u0020already\u0020exist\u0029.",
             "url": "classes/JDWX-Param-ParameterSet.html#method_addParameters"
+        },                {
+            "fqsen": "\\JDWX\\Param\\ParameterSet\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/JDWX-Param-ParameterSet.html#method_count"
+        },                {
+            "fqsen": "\\JDWX\\Param\\ParameterSet\u003A\u003Aempty\u0028\u0029",
+            "name": "empty",
+            "summary": "",
+            "url": "classes/JDWX-Param-ParameterSet.html#method_empty"
         },                {
             "fqsen": "\\JDWX\\Param\\ParameterSet\u003A\u003Aget\u0028\u0029",
             "name": "get",
@@ -1621,6 +1651,11 @@ Search.appendIndex(
             "summary": "Whether\u0020this\u0020parameter\u0020set\u0020can\u0020be\u0020modified\u0020after\u0020creation.",
             "url": "classes/JDWX-Param-ParameterSet.html#property_bMutable"
         },                {
+            "fqsen": "\\JDWX\\Param\\ParameterTypeError",
+            "name": "ParameterTypeError",
+            "summary": "",
+            "url": "classes/JDWX-Param-ParameterTypeError.html"
+        },                {
             "fqsen": "\\JDWX\\Param\\Parse",
             "name": "Parse",
             "summary": "Static\u0020utility\u0020class\u0020for\u0020parsing\u0020and\u0020validating\u0020string\u0020values.",
@@ -1673,13 +1708,18 @@ Search.appendIndex(
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AexistingDirectory\u0028\u0029",
             "name": "existingDirectory",
-            "summary": "Validates\u0020that\u0020a\u0020path\u0020is\u0020an\u0020existing\u0020directory.",
+            "summary": "Parses\u0020a\u0020path\u0020to\u0020an\u0020existing\u0020directory.",
             "url": "classes/JDWX-Param-Parse.html#method_existingDirectory"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AexistingFilename\u0028\u0029",
             "name": "existingFilename",
-            "summary": "Validates\u0020that\u0020a\u0020path\u0020is\u0020an\u0020existing\u0020file.",
+            "summary": "Parses\u0020a\u0020path\u0020to\u0020an\u0020existing\u0020file.",
             "url": "classes/JDWX-Param-Parse.html#method_existingFilename"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AexistingPath\u0028\u0029",
+            "name": "existingPath",
+            "summary": "Parses\u0020a\u0020path\u0020that\u0020exists\u0020in\u0020the\u0020filesystem.\u0020Does\u0020not\u0020require\u0020the\u0020path\u0020to\u0020point\nto\u0020any\u0020specific\u0020type\u0020of\u0020filesystem\u0020object.",
+            "url": "classes/JDWX-Param-Parse.html#method_existingPath"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Afloat\u0028\u0029",
             "name": "float",
@@ -1688,22 +1728,27 @@ Search.appendIndex(
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AfloatRangeClosed\u0028\u0029",
             "name": "floatRangeClosed",
-            "summary": "Parses\u0020a\u0020float\u0020and\u0020validates\u0020it\u0027s\u0020within\u0020a\u0020closed\u0020range\u0020\u0028exclusive\u0020bounds\u0029.",
+            "summary": "Parses\u0020a\u0020float\u0020and\u0020validates\u0020it\u0020is\u0020within\u0020a\u0020closed\u0020range\u0020\u0028exclusive\u0020bounds\u0029.",
             "url": "classes/JDWX-Param-Parse.html#method_floatRangeClosed"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AfloatRangeHalfClosed\u0028\u0029",
             "name": "floatRangeHalfClosed",
-            "summary": "Parses\u0020a\u0020float\u0020and\u0020validates\u0020it\u0027s\u0020within\u0020a\u0020half\u002Dclosed\u0020range\u0020\u005Bmin,\u0020max\u0029.",
+            "summary": "Parses\u0020a\u0020float\u0020and\u0020validates\u0020it\u0020is\u0020within\u0020a\u0020half\u002Dclosed\u0020range\u0020\u005Bmin,\u0020max\u0029.",
             "url": "classes/JDWX-Param-Parse.html#method_floatRangeHalfClosed"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AfloatRangeOpen\u0028\u0029",
             "name": "floatRangeOpen",
-            "summary": "Parses\u0020a\u0020float\u0020and\u0020validates\u0020it\u0027s\u0020within\u0020an\u0020open\u0020range\u0020\u005Bmin,\u0020max\u005D.",
+            "summary": "Parses\u0020a\u0020float\u0020and\u0020validates\u0020it\u0020is\u0020within\u0020an\u0020open\u0020range\u0020\u005Bmin,\u0020max\u005D.",
             "url": "classes/JDWX-Param-Parse.html#method_floatRangeOpen"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Afqdn\u0028\u0029",
+            "name": "fqdn",
+            "summary": "Loosely\u0020validates\u0020an\u0020FQDN.\u0020More\u0020permissive\u0020than\u0020hostname\u0028\u0029\u0020\u0028e.g.,\u0020allows\nleading\u002Dunderscore\u0020labels\u0020such\u0020as\u0020_dmarc.example.com\u0020or\u0020SRV\u0020record\u0020names\u0029.",
+            "url": "classes/JDWX-Param-Parse.html#method_fqdn"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Aglob\u0028\u0029",
             "name": "glob",
-            "summary": "Executes\u0020a\u0020glob\u0020pattern\u0020and\u0020returns\u0020matching\u0020filenames.",
+            "summary": "Executes\u0020a\u0020glob\u0020pattern\u0020and\u0020returns\u0020matching\u0020filenames.\u0020This\u0020is\u0020a\u0020general\u002Dpurpose\u0020function,\nso\u0020no\u0020sanity\u0020checking\u0020of\u0020the\u0020pathname\u0020is\u0020performed.\u0020Do\u0020that\u0020before\u0020using\u0020this\u0020method\nif\u0020the\u0020glob\u0020pattern\u0020originates\u0020from\u0020untrusted\u0020input.",
             "url": "classes/JDWX-Param-Parse.html#method_glob"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Ahostname\u0028\u0029",
@@ -1718,17 +1763,17 @@ Search.appendIndex(
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AintRangeClosed\u0028\u0029",
             "name": "intRangeClosed",
-            "summary": "Parses\u0020an\u0020integer\u0020and\u0020validates\u0020it\u0027s\u0020within\u0020a\u0020closed\u0020range\u0020\u0028exclusive\u0020bounds\u0029.",
+            "summary": "Parses\u0020an\u0020integer\u0020and\u0020validates\u0020it\u0020is\u0020within\u0020a\u0020closed\u0020range\u0020\u0028exclusive\u0020bounds\u0029.",
             "url": "classes/JDWX-Param-Parse.html#method_intRangeClosed"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AintRangeHalfClosed\u0028\u0029",
             "name": "intRangeHalfClosed",
-            "summary": "Parses\u0020an\u0020integer\u0020and\u0020validates\u0020it\u0027s\u0020within\u0020a\u0020half\u002Dclosed\u0020range\u0020\u005Bmin,\u0020max\u0029.",
+            "summary": "Parses\u0020an\u0020integer\u0020and\u0020validates\u0020it\u0020is\u0020within\u0020a\u0020half\u002Dclosed\u0020range\u0020\u005Bmin,\u0020max\u0029.",
             "url": "classes/JDWX-Param-Parse.html#method_intRangeHalfClosed"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AintRangeOpen\u0028\u0029",
             "name": "intRangeOpen",
-            "summary": "Parses\u0020an\u0020integer\u0020and\u0020validates\u0020it\u0027s\u0020within\u0020an\u0020open\u0020range\u0020\u005Bmin,\u0020max\u005D.",
+            "summary": "Parses\u0020an\u0020integer\u0020and\u0020validates\u0020it\u0020is\u0020within\u0020an\u0020open\u0020range\u0020\u005Bmin,\u0020max\u005D.",
             "url": "classes/JDWX-Param-Parse.html#method_intRangeOpen"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Aip\u0028\u0029",
@@ -1736,19 +1781,34 @@ Search.appendIndex(
             "summary": "Validates\u0020an\u0020IP\u0020address\u0020\u0028IPv4\u0020or\u0020IPv6\u0029.",
             "url": "classes/JDWX-Param-Parse.html#method_ip"
         },                {
+            "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AipBlock\u0028\u0029",
+            "name": "ipBlock",
+            "summary": "Validates\u0020an\u0020IP\u0020address\u0020block.",
+            "url": "classes/JDWX-Param-Parse.html#method_ipBlock"
+        },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Aipv4\u0028\u0029",
             "name": "ipv4",
             "summary": "Validates\u0020an\u0020IPv4\u0020address.",
             "url": "classes/JDWX-Param-Parse.html#method_ipv4"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Aipv4Block\u0028\u0029",
+            "name": "ipv4Block",
+            "summary": "Validates\u0020an\u0020IPv4\u0020address\u0020block.",
+            "url": "classes/JDWX-Param-Parse.html#method_ipv4Block"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Aipv6\u0028\u0029",
             "name": "ipv6",
             "summary": "Validates\u0020an\u0020IPv6\u0020address.",
             "url": "classes/JDWX-Param-Parse.html#method_ipv6"
         },                {
+            "fqsen": "\\JDWX\\Param\\Parse\u003A\u003Aipv6Block\u0028\u0029",
+            "name": "ipv6Block",
+            "summary": "",
+            "url": "classes/JDWX-Param-Parse.html#method_ipv6Block"
+        },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003AnonexistentFilename\u0028\u0029",
             "name": "nonexistentFilename",
-            "summary": "Validates\u0020that\u0020a\u0020filename\u0020path\u0020does\u0020not\u0020exist.",
+            "summary": "Validates\u0020that\u0020a\u0020filename\u0020path\u0020does\u0020not\u0020exist.\u0020Naturally,\u0020nothing\nstops\u0020something\u0020else\u0020from\u0020creating\u0020something\u0020a\u0020microsecond\u0020after\u0020you\u0020check.",
             "url": "classes/JDWX-Param-Parse.html#method_nonexistentFilename"
         },                {
             "fqsen": "\\JDWX\\Param\\Parse\u003A\u003ApositiveFloat\u0028\u0029",
@@ -1871,6 +1931,11 @@ Search.appendIndex(
             "summary": "Validates\u0020if\u0020a\u0020path\u0020is\u0020an\u0020existing\u0020file\u0020or\u0020directory.",
             "url": "classes/JDWX-Param-Validate.html#method_existingFilename"
         },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003AexistingPath\u0028\u0029",
+            "name": "existingPath",
+            "summary": "Validates\u0020if\u0020a\u0020path\u0020exists.\u0020Does\u0020not\u0020make\u0020any\u0020statement\nabout\u0020what\u0020is\u0020at\u0020that\u0020path\u0020\u0028file,\u0020directory,\u0020fifo,\u0020device\u0020node...\u0029",
+            "url": "classes/JDWX-Param-Validate.html#method_existingPath"
+        },                {
             "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Afloat\u0028\u0029",
             "name": "float",
             "summary": "Validates\u0020if\u0020a\u0020string\u0020can\u0020be\u0020parsed\u0020as\u0020a\u0020floating\u002Dpoint\u0020number.",
@@ -1890,6 +1955,11 @@ Search.appendIndex(
             "name": "floatRangeOpen",
             "summary": "Validates\u0020if\u0020a\u0020string\u0020is\u0020a\u0020float\u0020within\u0020an\u0020open\u0020range\u0020\u005Bmin,\u0020max\u005D.",
             "url": "classes/JDWX-Param-Validate.html#method_floatRangeOpen"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Afqdn\u0028\u0029",
+            "name": "fqdn",
+            "summary": "Loose\u0020validation\u0020of\u0020FQDNs.\u0020For\u0020stricter\u0020validation,\u0020use\u0020Validate\u003A\u003Ahostname\u0028\u0029.",
+            "url": "classes/JDWX-Param-Validate.html#method_fqdn"
         },                {
             "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Ahostname\u0028\u0029",
             "name": "hostname",
@@ -1921,15 +1991,75 @@ Search.appendIndex(
             "summary": "Validates\u0020if\u0020a\u0020string\u0020is\u0020a\u0020valid\u0020IP\u0020address\u0020\u0028IPv4\u0020or\u0020IPv6\u0029.",
             "url": "classes/JDWX-Param-Validate.html#method_ip"
         },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003AipBlock\u0028\u0029",
+            "name": "ipBlock",
+            "summary": "Validates\u0020if\u0020a\u0020string\u0020is\u0020a\u0020valid\u0020IP\u0020address\u0020block\u0020\u0028IPv4\u0020or\u0020IPv6\u0029.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipBlock"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003AipInCIDR\u0028\u0029",
+            "name": "ipInCIDR",
+            "summary": "",
+            "url": "classes/JDWX-Param-Validate.html#method_ipInCIDR"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003AipNotBogon\u0028\u0029",
+            "name": "ipNotBogon",
+            "summary": "Determines\u0020if\u0020an\u0020IP\u0020address\u0020is\u0020not\u0020a\u0020bogon.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipNotBogon"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003AipPrivate\u0028\u0029",
+            "name": "ipPrivate",
+            "summary": "Determines\u0020if\u0020an\u0020IP\u0020address\u0020is\u0020private.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipPrivate"
+        },                {
             "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv4\u0028\u0029",
             "name": "ipv4",
             "summary": "Validates\u0020if\u0020a\u0020string\u0020is\u0020a\u0020valid\u0020IPv4\u0020address.",
             "url": "classes/JDWX-Param-Validate.html#method_ipv4"
         },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv4Block\u0028\u0029",
+            "name": "ipv4Block",
+            "summary": "Validates\u0020if\u0020a\u0020string\u0020is\u0020a\u0020valid\u0020IPv4\u0020address\u0020block,\u0020e.g.,\u0020\u0060192.168.0.0\/24\u0060.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv4Block"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv4InCIDR\u0028\u0029",
+            "name": "ipv4InCIDR",
+            "summary": "",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv4InCIDR"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv4NotBogon\u0028\u0029",
+            "name": "ipv4NotBogon",
+            "summary": "Validates\u0020whether\u0020an\u0020IPv4\u0020address\u0020is\u0020valid\u0020and\u0020not\u0020a\u0020bogon.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv4NotBogon"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv4Private\u0028\u0029",
+            "name": "ipv4Private",
+            "summary": "Checks\u0020if\u0020an\u0020IPv4\u0020address\u0020is\u0020valid\u0020and\u0020private.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv4Private"
+        },                {
             "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv6\u0028\u0029",
             "name": "ipv6",
             "summary": "Validates\u0020if\u0020a\u0020string\u0020is\u0020a\u0020valid\u0020IPv6\u0020address.",
             "url": "classes/JDWX-Param-Validate.html#method_ipv6"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv6Block\u0028\u0029",
+            "name": "ipv6Block",
+            "summary": "Validates\u0020if\u0020a\u0020string\u0020is\u0020a\u0020valid\u0020IPv6\u0020address\u0020block,\u0020e.g.,\u0020\u00602601\u003Adb8\u003A\u003A\/64\u0060.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv6Block"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv6InCIDR\u0028\u0029",
+            "name": "ipv6InCIDR",
+            "summary": "",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv6InCIDR"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv6NotBogon\u0028\u0029",
+            "name": "ipv6NotBogon",
+            "summary": "Validates\u0020whether\u0020an\u0020IPv6\u0020address\u0020is\u0020valid\u0020and\u0020not\u0020a\u0020bogon\u0020\u0028unroutable\u0020address\u0029.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv6NotBogon"
+        },                {
+            "fqsen": "\\JDWX\\Param\\Validate\u003A\u003Aipv6Private\u0028\u0029",
+            "name": "ipv6Private",
+            "summary": "Checks\u0020if\u0020an\u0020IPv6\u0020address\u0020is\u0020valid\u0020and\u0020private.",
+            "url": "classes/JDWX-Param-Validate.html#method_ipv6Private"
         },                {
             "fqsen": "\\JDWX\\Param\\Validate\u003A\u003AnonexistentFilename\u0028\u0029",
             "name": "nonexistentFilename",

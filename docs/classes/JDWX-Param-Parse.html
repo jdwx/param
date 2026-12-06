@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,7 +19,6 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
-        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -53,8 +52,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category -namespaces">
+<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/jdwx.html" class="">JDWX</a>
@@ -67,7 +66,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category -packages">
+                <section class="phpdocumentor-sidebar__category">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/Application.html" class="">Application</a>
@@ -75,22 +74,21 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category -reports">
+    <section class="phpdocumentor-sidebar__category">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category -indices">
+    <section class="phpdocumentor-sidebar__category">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -nine phpdocumentor-content">
-                                <section>
-                                        <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -eight phpdocumentor-content">
+                    <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/jdwx.html">JDWX</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/jdwx-param.html">Param</a></li>
     </ul>
@@ -110,20 +108,14 @@
     
     </h2>
 
-<div class="phpdocumentor-label-line">
-
-
-</div>
-
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">18</span>
+    <span class="phpdocumentor-element-found-in__line">21</span>
 
     </aside>
 
             <p class="phpdocumentor-summary">Static utility class for parsing and validating string values.</p>
-
 
     <section class="phpdocumentor-description"><p>The Parse class provides methods to convert string inputs to specific types
 with validation. Each method validates the input and throws ParseException
@@ -137,266 +129,292 @@ internally by Parameter classes to handle type-safe conversions.</p>
 
 
 
+
 <h3 id="toc">
     Table of Contents
-    <a href="classes/JDWX-Param-Parse.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
-
+    <a href="#toc" class="headerlink"><i class="fas fa-link"></i></a>
 </h3>
 
-
-
-
-
-
-
-
-
-
-<h4 id="toc-methods">
-    Methods
-    <a href="classes/JDWX-Param-Parse.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
-
-</h4>
 <dl class="phpdocumentor-table-of-contents">
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_arrayMap">arrayMap()</a>
+                        <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-Parse.html#method_arrayMap">arrayMap()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Maps a key to its corresponding value in an associative array.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_arrayValue">arrayValue()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_arrayValue">arrayValue()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates that a value exists in an array of allowed values.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_bool">bool()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_bool">bool()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
 <dd>Parses a string to a boolean value.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_constant">constant()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_constant">constant()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates that a string matches a specific constant value.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_currency">currency()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_currency">currency()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
 <dd>Parses a currency string to cents (integer).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_date">date()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_date">date()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Parses and validates a date string.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_dateTime">dateTime()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_dateTime">dateTime()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Parses and validates a date-time string.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_emailAddress">emailAddress()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_emailAddress">emailAddress()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates an email address.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_emailUsername">emailUsername()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_emailUsername">emailUsername()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates an email username (local part before @).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_existingDirectory">existingDirectory()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_existingDirectory">existingDirectory()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd>Validates that a path is an existing directory.</dd>
+<dd>Parses a path to an existing directory.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_existingFilename">existingFilename()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_existingFilename">existingFilename()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd>Validates that a path is an existing file.</dd>
+<dd>Parses a path to an existing file.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_float">float()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_existingPath">existingPath()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+<dd>Parses a path that exists in the filesystem. Does not require the path to point
+to any specific type of filesystem object.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-Parse.html#method_float">float()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
 <dd>Parses a string to a floating-point number.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_floatRangeClosed">floatRangeClosed()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_floatRangeClosed">floatRangeClosed()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
-<dd>Parses a float and validates it&#039;s within a closed range (exclusive bounds).</dd>
+<dd>Parses a float and validates it is within a closed range (exclusive bounds).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_floatRangeHalfClosed">floatRangeHalfClosed()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_floatRangeHalfClosed">floatRangeHalfClosed()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
-<dd>Parses a float and validates it&#039;s within a half-closed range [min, max).</dd>
+<dd>Parses a float and validates it is within a half-closed range [min, max).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_floatRangeOpen">floatRangeOpen()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_floatRangeOpen">floatRangeOpen()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
-<dd>Parses a float and validates it&#039;s within an open range [min, max].</dd>
+<dd>Parses a float and validates it is within an open range [min, max].</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_glob">glob()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_fqdn">fqdn()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+<dd>Loosely validates an FQDN. More permissive than hostname() (e.g., allows
+leading-underscore labels such as _dmarc.example.com or SRV record names).</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-Parse.html#method_glob">glob()</a>
     <span>
                                 &nbsp;: array&lt;int, string&gt;    </span>
 </dt>
-<dd>Executes a glob pattern and returns matching filenames.</dd>
+<dd>Executes a glob pattern and returns matching filenames. This is a general-purpose function,
+so no sanity checking of the pathname is performed. Do that before using this method
+if the glob pattern originates from untrusted input.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_hostname">hostname()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_hostname">hostname()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates a hostname.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_int">int()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_int">int()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
 <dd>Parses a string to an integer.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_intRangeClosed">intRangeClosed()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_intRangeClosed">intRangeClosed()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd>Parses an integer and validates it&#039;s within a closed range (exclusive bounds).</dd>
+<dd>Parses an integer and validates it is within a closed range (exclusive bounds).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_intRangeHalfClosed">intRangeHalfClosed()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_intRangeHalfClosed">intRangeHalfClosed()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd>Parses an integer and validates it&#039;s within a half-closed range [min, max).</dd>
+<dd>Parses an integer and validates it is within a half-closed range [min, max).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_intRangeOpen">intRangeOpen()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_intRangeOpen">intRangeOpen()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd>Parses an integer and validates it&#039;s within an open range [min, max].</dd>
+<dd>Parses an integer and validates it is within an open range [min, max].</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_ip">ip()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_ip">ip()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates an IP address (IPv4 or IPv6).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_ipv4">ipv4()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_ipBlock">ipBlock()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+<dd>Validates an IP address block.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-Parse.html#method_ipv4">ipv4()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates an IPv4 address.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_ipv6">ipv6()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_ipv4Block">ipv4Block()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+<dd>Validates an IPv4 address block.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-Parse.html#method_ipv6">ipv6()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Validates an IPv6 address.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_nonexistentFilename">nonexistentFilename()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_ipv6Block">ipv6Block()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd>Validates that a filename path does not exist.</dd>
+<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_positiveFloat">positiveFloat()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_nonexistentFilename">nonexistentFilename()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+<dd>Validates that a filename path does not exist. Naturally, nothing
+stops something else from creating something a microsecond after you check.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a href="classes/JDWX-Param-Parse.html#method_positiveFloat">positiveFloat()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
 <dd>Parses a string to a positive floating-point number (&gt; 0).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_positiveInt">positiveInt()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_positiveInt">positiveInt()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
 <dd>Parses a string to a positive integer (&gt; 0).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_roundedFloat">roundedFloat()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_roundedFloat">roundedFloat()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
 <dd>Parses a string to a float and rounds it to the specified precision.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_roundedInt">roundedInt()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_roundedInt">roundedInt()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
 <dd>Parses a string to a float, rounds it, then converts to integer.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_summarizeOptions">summarizeOptions()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_summarizeOptions">summarizeOptions()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Creates a summary string of options for error messages.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_time">time()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_time">time()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Parses and validates a time string.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_timeStamp">timeStamp()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_timeStamp">timeStamp()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
 <dd>Parses a date-time string and converts it to a Unix timestamp.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_unsignedFloat">unsignedFloat()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_unsignedFloat">unsignedFloat()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
 <dd>Parses a string to a non-negative floating-point number (&gt;= 0).</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/JDWX-Param-Parse.html#method_unsignedInt">unsignedInt()</a>
+    <a href="classes/JDWX-Param-Parse.html#method_unsignedInt">unsignedInt()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
 <dd>Parses a string to a non-negative integer (&gt;= 0).</dd>
 
-    </dl>
+        </dl>
 
 
 
@@ -408,7 +426,6 @@ internally by Parameter classes to handle type-safe conversions.</p>
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
             <a href="classes/JDWX-Param-Parse.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
-
         </h3>
                     <article
         class="phpdocumentor-element
@@ -419,12 +436,11 @@ internally by Parameter classes to handle type-safe conversions.</p>
     <h4 class="phpdocumentor-element__name" id="method_arrayMap">
         arrayMap()
         <a href="classes/JDWX-Param-Parse.html#method_arrayMap" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">30</span>
+    <span class="phpdocumentor-element-found-in__line">33</span>
 
     </aside>
 
@@ -434,9 +450,6 @@ internally by Parameter classes to handle type-safe conversions.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">arrayMap</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stKey</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string, string&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_r</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -472,8 +485,7 @@ internally by Parameter classes to handle type-safe conversions.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_arrayMap#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -486,19 +498,15 @@ internally by Parameter classes to handle type-safe conversions.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The mapped value for the given key</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The mapped value for the given key</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -509,12 +517,11 @@ internally by Parameter classes to handle type-safe conversions.</p>
     <h4 class="phpdocumentor-element__name" id="method_arrayValue">
         arrayValue()
         <a href="classes/JDWX-Param-Parse.html#method_arrayValue" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">48</span>
+    <span class="phpdocumentor-element-found-in__line">51</span>
 
     </aside>
 
@@ -524,9 +531,6 @@ internally by Parameter classes to handle type-safe conversions.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">arrayValue</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stValue</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;int, string&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_r</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -562,8 +566,7 @@ internally by Parameter classes to handle type-safe conversions.</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_arrayValue#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -576,19 +579,15 @@ internally by Parameter classes to handle type-safe conversions.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated value</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -599,12 +598,11 @@ internally by Parameter classes to handle type-safe conversions.</p>
     <h4 class="phpdocumentor-element__name" id="method_bool">
         bool()
         <a href="classes/JDWX-Param-Parse.html#method_bool" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">69</span>
+    <span class="phpdocumentor-element-found-in__line">72</span>
 
     </aside>
 
@@ -614,9 +612,6 @@ internally by Parameter classes to handle type-safe conversions.</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">bool</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stBool</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
         <section class="phpdocumentor-description"><p>Accepts numeric values (0 = false, non-zero = true) and text values
 such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
@@ -646,8 +641,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_bool#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -660,19 +654,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">bool</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed boolean value</p>
+    <span class="phpdocumentor-signature__response_type">bool</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed boolean value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -683,12 +673,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_constant">
         constant()
         <a href="classes/JDWX-Param-Parse.html#method_constant" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">90</span>
+    <span class="phpdocumentor-element-found-in__line">94</span>
 
     </aside>
 
@@ -698,9 +687,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">constant</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stString</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stConstant</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -736,8 +722,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_constant#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -750,19 +735,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated string (same as input if valid)</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated string (same as input if valid)</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -773,12 +754,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_currency">
         currency()
         <a href="classes/JDWX-Param-Parse.html#method_currency" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">108</span>
+    <span class="phpdocumentor-element-found-in__line">112</span>
 
     </aside>
 
@@ -788,9 +768,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">currency</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stCurrency</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
         <section class="phpdocumentor-description"><p>Converts currency amounts like &quot;$1.23&quot; or &quot;1.23&quot; to cents (123).</p>
 </section>
 
@@ -819,8 +796,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_currency#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -833,19 +809,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The currency amount in cents</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The currency amount in cents</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -856,12 +828,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_date">
         date()
         <a href="classes/JDWX-Param-Parse.html#method_date" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">126</span>
+    <span class="phpdocumentor-element-found-in__line">130</span>
 
     </aside>
 
@@ -871,9 +842,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">date</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stDate</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -900,8 +868,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_date#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -914,19 +881,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated date string in standard format</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated date string in standard format</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -937,12 +900,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_dateTime">
         dateTime()
         <a href="classes/JDWX-Param-Parse.html#method_dateTime" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">143</span>
+    <span class="phpdocumentor-element-found-in__line">147</span>
 
     </aside>
 
@@ -952,9 +914,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">dateTime</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stDateTime</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -981,8 +940,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_dateTime#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -995,19 +953,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated date-time string in standard format</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated date-time string in standard format</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1018,12 +972,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_emailAddress">
         emailAddress()
         <a href="classes/JDWX-Param-Parse.html#method_emailAddress" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">160</span>
+    <span class="phpdocumentor-element-found-in__line">164</span>
 
     </aside>
 
@@ -1033,9 +986,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">emailAddress</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stEmail</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1062,8 +1012,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_emailAddress#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1076,19 +1025,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated email address</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated email address</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1099,12 +1044,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_emailUsername">
         emailUsername()
         <a href="classes/JDWX-Param-Parse.html#method_emailUsername" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">176</span>
+    <span class="phpdocumentor-element-found-in__line">180</span>
 
     </aside>
 
@@ -1114,9 +1058,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">emailUsername</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stUsername</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1143,8 +1084,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_emailUsername#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1157,19 +1097,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated email username</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated email username</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1180,24 +1116,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_existingDirectory">
         existingDirectory()
         <a href="classes/JDWX-Param-Parse.html#method_existingDirectory" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">192</span>
+    <span class="phpdocumentor-element-found-in__line">196</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Validates that a path is an existing directory.</p>
+        <p class="phpdocumentor-summary">Parses a path to an existing directory.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">existingDirectory</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stDir</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1224,8 +1156,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_existingDirectory#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1238,19 +1169,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated directory path</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated directory path</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1261,24 +1188,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_existingFilename">
         existingFilename()
         <a href="classes/JDWX-Param-Parse.html#method_existingFilename" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">208</span>
+    <span class="phpdocumentor-element-found-in__line">212</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Validates that a path is an existing file.</p>
+        <p class="phpdocumentor-summary">Parses a path to an existing file.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">existingFilename</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFile</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1305,8 +1228,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_existingFilename#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1319,19 +1241,66 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated file path</p>
+</section>
+
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                    -static                    "
+>
+    <h4 class="phpdocumentor-element__name" id="method_existingPath">
+        existingPath()
+        <a href="classes/JDWX-Param-Parse.html#method_existingPath" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">228</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Parses a path that exists in the filesystem. Does not require the path to point
+to any specific type of filesystem object.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">existingPath</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stPath</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_stPath</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_nstError</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string|null</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
 
     
 
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated file path</p>
-</section>
-
-            </section>
-
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+        
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1342,12 +1311,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_float">
         float()
         <a href="classes/JDWX-Param-Parse.html#method_float" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">224</span>
+    <span class="phpdocumentor-element-found-in__line">244</span>
 
     </aside>
 
@@ -1357,9 +1325,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">float</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1386,8 +1351,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_float#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1400,19 +1364,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">float</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed float value</p>
+    <span class="phpdocumentor-signature__response_type">float</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed float value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1423,24 +1383,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_floatRangeClosed">
         floatRangeClosed()
         <a href="classes/JDWX-Param-Parse.html#method_floatRangeClosed" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">242</span>
+    <span class="phpdocumentor-element-found-in__line">262</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Parses a float and validates it&#039;s within a closed range (exclusive bounds).</p>
+        <p class="phpdocumentor-summary">Parses a float and validates it is within a closed range (exclusive bounds).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">floatRangeClosed</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">float&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fMin</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">float&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fMax</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1485,8 +1441,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_floatRangeClosed#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1499,19 +1454,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">float</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed and validated float</p>
+    <span class="phpdocumentor-signature__response_type">float</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed and validated float</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1522,24 +1473,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_floatRangeHalfClosed">
         floatRangeHalfClosed()
         <a href="classes/JDWX-Param-Parse.html#method_floatRangeHalfClosed" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">261</span>
+    <span class="phpdocumentor-element-found-in__line">281</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Parses a float and validates it&#039;s within a half-closed range [min, max).</p>
+        <p class="phpdocumentor-summary">Parses a float and validates it is within a half-closed range [min, max).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">floatRangeHalfClosed</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">float&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fMin</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">float&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fMax</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1584,8 +1531,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_floatRangeHalfClosed#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1598,19 +1544,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">float</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed and validated float</p>
+    <span class="phpdocumentor-signature__response_type">float</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed and validated float</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1621,24 +1563,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_floatRangeOpen">
         floatRangeOpen()
         <a href="classes/JDWX-Param-Parse.html#method_floatRangeOpen" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">280</span>
+    <span class="phpdocumentor-element-found-in__line">300</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Parses a float and validates it&#039;s within an open range [min, max].</p>
+        <p class="phpdocumentor-summary">Parses a float and validates it is within an open range [min, max].</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">floatRangeOpen</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">float&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fMin</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">float&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_fMax</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1683,8 +1621,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_floatRangeOpen#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1697,19 +1634,99 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">float</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed and validated float</p>
+    <span class="phpdocumentor-signature__response_type">float</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed and validated float</p>
 </section>
 
-            </section>
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                    -static                    "
+>
+    <h4 class="phpdocumentor-element__name" id="method_fqdn">
+        fqdn()
+        <a href="classes/JDWX-Param-Parse.html#method_fqdn" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">320</span>
 
+    </aside>
+
+        <p class="phpdocumentor-summary">Loosely validates an FQDN. More permissive than hostname() (e.g., allows
+leading-underscore labels such as _dmarc.example.com or SRV record names).</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">fqdn</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFQDN</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAllowSpaces</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+        <section class="phpdocumentor-description"><p>For stricter validation, use hostname() instead.</p>
+</section>
+
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_stFQDN</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>The FQDN to validate</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_nstError</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string|null</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Optional custom error message</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bAllowSpaces</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Whether to allow spaces in the FQDN</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/JDWX-Param-ParseException.html"><abbr title="\JDWX\Param\ParseException">ParseException</abbr></a></span>
+                                                            
+                                                 <section class="phpdocumentor-description"><p>If the string is not a valid FQDN</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated FQDN, lowercased and trimmed</p>
+</section>
+
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1720,24 +1737,22 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_glob">
         glob()
         <a href="classes/JDWX-Param-Parse.html#method_glob" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">298</span>
+    <span class="phpdocumentor-element-found-in__line">340</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Executes a glob pattern and returns matching filenames.</p>
+        <p class="phpdocumentor-summary">Executes a glob pattern and returns matching filenames. This is a general-purpose function,
+so no sanity checking of the pathname is performed. Do that before using this method
+if the glob pattern originates from untrusted input.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">glob</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stGlob</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iFlags</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">0</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAllowEmpty</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">glob</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stGlob</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iFlags</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAllowEmpty</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1753,7 +1768,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_iFlags</span>
                 : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">0</span>            </dt>
+                            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Optional flags for the glob function</p>
 </section>
@@ -1773,8 +1788,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_glob#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1787,19 +1801,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>A list of filenames matching the glob pattern</p>
+    <span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>A list of filenames matching the glob pattern</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1810,12 +1820,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_hostname">
         hostname()
         <a href="classes/JDWX-Param-Parse.html#method_hostname" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">315</span>
+    <span class="phpdocumentor-element-found-in__line">357</span>
 
     </aside>
 
@@ -1825,9 +1834,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">hostname</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stHost</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1854,8 +1860,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_hostname#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1868,19 +1873,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated hostname</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated hostname</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1891,12 +1892,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_int">
         int()
         <a href="classes/JDWX-Param-Parse.html#method_int" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">331</span>
+    <span class="phpdocumentor-element-found-in__line">373</span>
 
     </aside>
 
@@ -1906,9 +1906,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">int</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -1935,8 +1932,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_int#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -1949,19 +1945,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed integer value</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed integer value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -1972,24 +1964,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_intRangeClosed">
         intRangeClosed()
         <a href="classes/JDWX-Param-Parse.html#method_intRangeClosed" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">349</span>
+    <span class="phpdocumentor-element-found-in__line">391</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Parses an integer and validates it&#039;s within a closed range (exclusive bounds).</p>
+        <p class="phpdocumentor-summary">Parses an integer and validates it is within a closed range (exclusive bounds).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">intRangeClosed</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iMin</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iMax</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2034,8 +2022,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_intRangeClosed#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2048,19 +2035,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed and validated integer</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed and validated integer</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2071,24 +2054,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_intRangeHalfClosed">
         intRangeHalfClosed()
         <a href="classes/JDWX-Param-Parse.html#method_intRangeHalfClosed" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">368</span>
+    <span class="phpdocumentor-element-found-in__line">410</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Parses an integer and validates it&#039;s within a half-closed range [min, max).</p>
+        <p class="phpdocumentor-summary">Parses an integer and validates it is within a half-closed range [min, max).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">intRangeHalfClosed</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iMin</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iMax</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2133,8 +2112,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_intRangeHalfClosed#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2147,19 +2125,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed and validated integer</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed and validated integer</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2170,24 +2144,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_intRangeOpen">
         intRangeOpen()
         <a href="classes/JDWX-Param-Parse.html#method_intRangeOpen" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">387</span>
+    <span class="phpdocumentor-element-found-in__line">429</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Parses an integer and validates it&#039;s within an open range [min, max].</p>
+        <p class="phpdocumentor-summary">Parses an integer and validates it is within an open range [min, max].</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">intRangeOpen</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iMin</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iMax</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2232,8 +2202,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_intRangeOpen#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2246,19 +2215,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed and validated integer</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed and validated integer</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2269,12 +2234,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_ip">
         ip()
         <a href="classes/JDWX-Param-Parse.html#method_ip" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">404</span>
+    <span class="phpdocumentor-element-found-in__line">447</span>
 
     </aside>
 
@@ -2282,11 +2246,8 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ip</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIP</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ip</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIP</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bNormalize</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">true</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2308,13 +2269,21 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
             </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bNormalize</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">true</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Whether to normalize the IP address (IPv6 only)</p>
+</section>
+
+            </dd>
             </dl>
 
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_ip#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2327,19 +2296,114 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated IP address</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated IP address</p>
 </section>
 
-            </section>
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                    -static                    "
+>
+    <h4 class="phpdocumentor-element__name" id="method_ipBlock">
+        ipBlock()
+        <a href="classes/JDWX-Param-Parse.html#method_ipBlock" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">466</span>
 
+    </aside>
+
+        <p class="phpdocumentor-summary">Validates an IP address block.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ipBlock</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIPBlock</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAllowAddress</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bMask</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bNormalize</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">true</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_stIPBlock</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>The IP address block to validate</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bAllowAddress</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Accept IP addresses without a netmask</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bMask</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Mask the address before returning</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bNormalize</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">true</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Normalize the address before returning (IPv6 only)</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_nstError</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string|null</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Optional custom error message</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/JDWX-Param-ParseException.html"><abbr title="\JDWX\Param\ParseException">ParseException</abbr></a></span>
+                                                            
+                                                 <section class="phpdocumentor-description"><p>If the string is not a valid IP address block</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>Validated IP address block</p>
+</section>
+
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2350,12 +2414,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_ipv4">
         ipv4()
         <a href="classes/JDWX-Param-Parse.html#method_ipv4" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">420</span>
+    <span class="phpdocumentor-element-found-in__line">483</span>
 
     </aside>
 
@@ -2365,9 +2428,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ipv4</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIP</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2394,8 +2454,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_ipv4#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2408,19 +2467,105 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated IPv4 address</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated IPv4 address</p>
 </section>
 
-            </section>
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                    -static                    "
+>
+    <h4 class="phpdocumentor-element__name" id="method_ipv4Block">
+        ipv4Block()
+        <a href="classes/JDWX-Param-Parse.html#method_ipv4Block" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">501</span>
 
+    </aside>
+
+        <p class="phpdocumentor-summary">Validates an IPv4 address block.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ipv4Block</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIPBlock</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAllowAddress</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bMask</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_stIPBlock</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>The IPv4 address block to validate</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bAllowAddress</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Accept IPv4 addresses without a netmask</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bMask</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Mask the address before returning</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_nstError</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string|null</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Optional custom error message</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/JDWX-Param-ParseException.html"><abbr title="\JDWX\Param\ParseException">ParseException</abbr></a></span>
+                                                            
+                                                 <section class="phpdocumentor-description"><p>If the string is not a valid IPv4 address block</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>Validated IPv4 address block</p>
+</section>
+
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2431,12 +2576,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_ipv6">
         ipv6()
         <a href="classes/JDWX-Param-Parse.html#method_ipv6" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">436</span>
+    <span class="phpdocumentor-element-found-in__line">531</span>
 
     </aside>
 
@@ -2444,11 +2588,8 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ipv6</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIP</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ipv6</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIP</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bNormalize</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">true</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2470,13 +2611,21 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
             </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bNormalize</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">true</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Normalize the address before returning</p>
+</section>
+
+            </dd>
             </dl>
 
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_ipv6#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2486,22 +2635,120 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/JDWX-Param-ParseException.html"><abbr title="\JDWX\Param\ParseException">ParseException</abbr></a></span>
                                                             
                                                  <section class="phpdocumentor-description"><p>If the string is not a valid IPv6 address</p>
+<p>Unlike IPv4, we can clean up IPv6 addresses by normalizing them and removing
+enclosing brackets if present. The normalize step will perform zero
+compression and will convert special forms like :ffff:255.255.255.255
+to ::ffff:ffff:ffff.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated IPv6 address</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated IPv6 address</p>
 </section>
 
-            </section>
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                    -static                    "
+>
+    <h4 class="phpdocumentor-element__name" id="method_ipv6Block">
+        ipv6Block()
+        <a href="classes/JDWX-Param-Parse.html#method_ipv6Block" class="headerlink"><i class="fas fa-link"></i></a>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">552</span>
 
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">ipv6Block</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stIPBlock</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bAllowAddress</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bMask</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_bNormalize</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">true</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_stIPBlock</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>The IPv6 address block to validate</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bAllowAddress</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Allow bare IPv6 addresses (without a netmask)</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bMask</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Mask the address before returning</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_bNormalize</span>
+                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">true</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Normalize the address before returning</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-signature__argument__name">$i_nstError</span>
+                : <span class="phpdocumentor-signature__argument__return-type">string|null</span>
+                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Optional custom error message</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                    <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/JDWX-Param-ParseException.html"><abbr title="\JDWX\Param\ParseException">ParseException</abbr></a></span>
+                                                            
+                                                 <section class="phpdocumentor-description"><p>If the string is not a valid IPv6 address block/</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>Validated IPv6 address block</p>
+</section>
+
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2512,24 +2759,21 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_nonexistentFilename">
         nonexistentFilename()
         <a href="classes/JDWX-Param-Parse.html#method_nonexistentFilename" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">452</span>
+    <span class="phpdocumentor-element-found-in__line">577</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Validates that a filename path does not exist.</p>
+        <p class="phpdocumentor-summary">Validates that a filename path does not exist. Naturally, nothing
+stops something else from creating something a microsecond after you check.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">nonexistentFilename</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFile</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2556,8 +2800,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_nonexistentFilename#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2570,19 +2813,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated file path</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated file path</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2593,12 +2832,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_positiveFloat">
         positiveFloat()
         <a href="classes/JDWX-Param-Parse.html#method_positiveFloat" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">472</span>
+    <span class="phpdocumentor-element-found-in__line">597</span>
 
     </aside>
 
@@ -2608,9 +2846,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">positiveFloat</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2637,8 +2872,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_positiveFloat#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2651,19 +2885,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">float</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed positive float value</p>
+    <span class="phpdocumentor-signature__response_type">float</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed positive float value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2674,12 +2904,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_positiveInt">
         positiveInt()
         <a href="classes/JDWX-Param-Parse.html#method_positiveInt" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">488</span>
+    <span class="phpdocumentor-element-found-in__line">613</span>
 
     </aside>
 
@@ -2689,9 +2918,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">positiveInt</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2718,8 +2944,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_positiveInt#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2732,19 +2957,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed positive integer value</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed positive integer value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2755,12 +2976,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_roundedFloat">
         roundedFloat()
         <a href="classes/JDWX-Param-Parse.html#method_roundedFloat" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">505</span>
+    <span class="phpdocumentor-element-found-in__line">630</span>
 
     </aside>
 
@@ -2768,11 +2988,8 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">roundedFloat</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iPrecision</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">0</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">roundedFloat</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iPrecision</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2788,7 +3005,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_iPrecision</span>
                 : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">0</span>            </dt>
+                            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Number of decimal places to round to</p>
 </section>
@@ -2808,8 +3025,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_roundedFloat#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2822,19 +3038,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">float</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed and rounded float value</p>
+    <span class="phpdocumentor-signature__response_type">float</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed and rounded float value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2845,12 +3057,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_roundedInt">
         roundedInt()
         <a href="classes/JDWX-Param-Parse.html#method_roundedInt" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">523</span>
+    <span class="phpdocumentor-element-found-in__line">651</span>
 
     </aside>
 
@@ -2858,11 +3069,8 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">roundedInt</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iPrecision</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">0</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">roundedInt</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_iPrecision</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -2878,9 +3086,9 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_iPrecision</span>
                 : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">0</span>            </dt>
+                            </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>Number of decimal places before rounding</p>
+                    <section class="phpdocumentor-description"><p>Number of decimal places before rounding (only negative values matter for ints!)</p>
 </section>
 
             </dd>
@@ -2898,8 +3106,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_roundedInt#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -2909,22 +3116,20 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/JDWX-Param-ParseException.html"><abbr title="\JDWX\Param\ParseException">ParseException</abbr></a></span>
                                                             
                                                  <section class="phpdocumentor-description"><p>If the string cannot be parsed as a float</p>
+<p>Note that positive precision values do not affect the integer conversion. Negative precision values
+round to the specified power of 10. For example, -2 rounds to the nearest hundred.</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed, rounded, and converted integer value</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed, rounded, and converted integer value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2935,12 +3140,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_summarizeOptions">
         summarizeOptions()
         <a href="classes/JDWX-Param-Parse.html#method_summarizeOptions" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">539</span>
+    <span class="phpdocumentor-element-found-in__line">667</span>
 
     </aside>
 
@@ -2948,11 +3152,8 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">summarizeOptions</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;int, string&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_rOptions</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">summarizeOptions</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;int, int|string&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_rOptions</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
         <section class="phpdocumentor-description"><p>Limits the display to the first 4 options plus &quot;...&quot; if there are more than 5 options.</p>
 </section>
 
@@ -2960,7 +3161,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-signature__argument__name">$i_rOptions</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;int, string&gt;</span>
+                : <span class="phpdocumentor-signature__argument__return-type">array&lt;int, int|string&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The list of options to summarize</p>
@@ -2971,17 +3172,13 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 
     
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>A comma-separated summary of the options</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>A comma-separated summary of the options</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -2992,12 +3189,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_time">
         time()
         <a href="classes/JDWX-Param-Parse.html#method_time" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">558</span>
+    <span class="phpdocumentor-element-found-in__line">686</span>
 
     </aside>
 
@@ -3007,9 +3203,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">time</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stTime</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -3036,8 +3229,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_time#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -3050,19 +3242,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">string</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The validated time string in standard format</p>
+    <span class="phpdocumentor-signature__response_type">string</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The validated time string in standard format</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -3073,12 +3261,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_timeStamp">
         timeStamp()
         <a href="classes/JDWX-Param-Parse.html#method_timeStamp" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">575</span>
+    <span class="phpdocumentor-element-found-in__line">703</span>
 
     </aside>
 
@@ -3088,9 +3275,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">timeStamp</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stTimeStamp</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -3117,8 +3301,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_timeStamp#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -3131,19 +3314,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The Unix timestamp</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The Unix timestamp</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -3154,12 +3333,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_unsignedFloat">
         unsignedFloat()
         <a href="classes/JDWX-Param-Parse.html#method_unsignedFloat" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">595</span>
+    <span class="phpdocumentor-element-found-in__line">723</span>
 
     </aside>
 
@@ -3169,9 +3347,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">unsignedFloat</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stFloat</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -3198,8 +3373,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_unsignedFloat#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -3212,19 +3386,15 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">float</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed non-negative float value</p>
+    <span class="phpdocumentor-signature__response_type">float</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed non-negative float value</p>
 </section>
 
-            </section>
-
+    
 </article>
                     <article
         class="phpdocumentor-element
@@ -3235,12 +3405,11 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <h4 class="phpdocumentor-element__name" id="method_unsignedInt">
         unsignedInt()
         <a href="classes/JDWX-Param-Parse.html#method_unsignedInt" class="headerlink"><i class="fas fa-link"></i></a>
-
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Parse.php"><a href="files/src-parse.html"><abbr title="src/Parse.php">Parse.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">611</span>
+    <span class="phpdocumentor-element-found-in__line">739</span>
 
     </aside>
 
@@ -3250,9 +3419,6 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     <span class="phpdocumentor-signature__visibility">public</span>
             <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">unsignedInt</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_stInt</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$i_nstError</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
-    <div class="phpdocumentor-label-line">
-        </div>
-    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
@@ -3279,8 +3445,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/JDWX-Param-Parse.html#method_unsignedInt#tags" class="headerlink"><i class="fas fa-link"></i></a>
-
+        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
     </h5>
     <dl class="phpdocumentor-tag-list">
                                     <dt class="phpdocumentor-tag-list__entry">
@@ -3293,175 +3458,82 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
 </section>
 
                                     </dd>
-                                            </dl>
+                        </dl>
 
-    
-
-            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">int</span>
-                    &mdash;
-                <section class="phpdocumentor-description"><p>The parsed non-negative integer value</p>
+    <span class="phpdocumentor-signature__response_type">int</span>
+            &mdash;
+            <section class="phpdocumentor-description"><p>The parsed non-negative integer value</p>
 </section>
 
-            </section>
-
+    
 </article>
             </section>
 
-        <div class="phpdocumentor-modal" id="source-view">
-    <div class="phpdocumentor-modal-bg" data-exit-button></div>
-    <div class="phpdocumentor-modal-container">
-        <div class="phpdocumentor-modal-content">
-            <pre style="max-height: 500px; overflow-y: scroll" data-src="files/src/Parse.php.txt" class="language-php line-numbers linkable-line-numbers"></pre>
-        </div>
-        <button data-exit-button class="phpdocumentor-modal__close">&times;</button>
-    </div>
-</div>
-
+        
     <script type="text/javascript">
-        (function () {
-            function loadExternalCodeSnippet(el, url, line) {
-                Array.prototype.slice.call(el.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                    const src = url || pre.getAttribute('data-src').replace(/\\/g, '/');
-                    const language = 'php';
+        function loadExternalCodeSnippets(line) {
+            Array.prototype.slice.call(document.querySelectorAll('pre[data-src]')).forEach((pre) => {
+                var src = pre.getAttribute('data-src').replace( /\\/g, '/');
+                var extension = (src.match(/\.(\w+)$/) || [, ''])[1];
+                var language = 'php';
 
-                    const code = document.createElement('code');
-                    code.className = 'language-' + language;
-                    pre.textContent = '';
-                    pre.setAttribute('data-line', line)
-                    code.textContent = 'Loading…';
-                    pre.appendChild(code);
+                var code = document.createElement('code');
+                code.className = 'language-' + language;
 
-                    var xhr = new XMLHttpRequest();
+                pre.textContent = '';
 
-                    xhr.open('GET', src, true);
+                pre.setAttribute('data-line', line)
+                code.textContent = 'Loading…';
 
-                    xhr.onreadystatechange = function () {
-                        if (xhr.readyState !== 4) {
-                            return;
-                        }
+                pre.appendChild(code);
+
+                var xhr = new XMLHttpRequest();
+
+                xhr.open('GET', src, true);
+
+                xhr.onreadystatechange = function () {
+                    if (xhr.readyState == 4) {
 
                         if (xhr.status < 400 && xhr.responseText) {
                             code.textContent = xhr.responseText;
+
                             Prism.highlightElement(code);
-                            return;
                         }
-
-                        if (xhr.status === 404) {
-                            code.textContent = '✖ Error: File could not be found';
-                            return;
-                        }
-
-                        if (xhr.status >= 400) {
+                        else if (xhr.status >= 400) {
                             code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                            return;
                         }
-
-                        code.textContent = '✖ Error: An unknown error occurred';
-                    };
-
-                    xhr.send(null);
-                });
-            }
-
-            const modalButtons = document.querySelectorAll("[data-modal]");
-            const openedAsLocalFile = window.location.protocol === 'file:';
-            if (modalButtons.length > 0 && openedAsLocalFile) {
-                console.warn(
-                    'Viewing the source code is unavailable because you are opening this page from the file:// scheme; ' +
-                    'browsers block XHR requests when a page is opened this way'
-                );
-            }
-
-            modalButtons.forEach(function (trigger) {
-                if (openedAsLocalFile) {
-                    trigger.setAttribute("hidden", "hidden");
-                }
-
-                trigger.addEventListener("click", function (event) {
-                    event.preventDefault();
-                    const modal = document.getElementById(trigger.dataset.modal);
-                    if (!modal) {
-                        console.error(`Modal with id "${trigger.dataset.modal}" could not be found`);
-                        return;
+                        else {
+                            code.textContent = '✖ Error: File does not exist, is empty or trying to view from localhost';
+                        }
                     }
-                    modal.classList.add("phpdocumentor-modal__open");
+                };
 
-                    loadExternalCodeSnippet(modal, trigger.dataset.src || null, trigger.dataset.line)
-                    const exits = modal.querySelectorAll("[data-exit-button]");
-                    exits.forEach(function (exit) {
-                        exit.addEventListener("click", function (event) {
-                            event.preventDefault();
-                            modal.classList.remove("phpdocumentor-modal__open");
-                        });
+                xhr.send(null);
+            });
+        }
+
+        var modals = document.querySelectorAll("[data-modal]");
+
+        modals.forEach(function (trigger) {
+            trigger.addEventListener("click", function (event) {
+                //event.preventDefault();
+                const modal = document.getElementById(trigger.dataset.modal);
+                modal.classList.add("phpdocumentor-modal__open");
+                loadExternalCodeSnippets(trigger.dataset.line)
+                const exits = modal.querySelectorAll("[data-exit-button]");
+                exits.forEach(function (exit) {
+                    exit.addEventListener("click", function (event) {
+                        event.preventDefault();
+                        modal.classList.remove("phpdocumentor-modal__open");
                     });
                 });
             });
-        })();
+        });
     </script>
 
     </article>
-                                </section>
-                <section class="phpdocumentor-on-this-page__sidebar">
-                                
-    <section class="phpdocumentor-on-this-page__content">
-        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
-
-        <ul class="phpdocumentor-list -clean">
-            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
-            <li>
-                <ul class="phpdocumentor-list -clean">
-                                                                                <li><a href="classes/JDWX-Param-Parse.html#toc-methods">Methods</a></li>
-                                    </ul>
-            </li>
-            
-            
-                        <li class="phpdocumentor-on-this-page-section__title">Methods</li>
-            <li>
-                <ul class="phpdocumentor-list -clean">
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_arrayMap">arrayMap()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_arrayValue">arrayValue()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_bool">bool()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_constant">constant()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_currency">currency()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_date">date()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_dateTime">dateTime()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_emailAddress">emailAddress()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_emailUsername">emailUsername()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_existingDirectory">existingDirectory()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_existingFilename">existingFilename()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_float">float()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_floatRangeClosed">floatRangeClosed()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_floatRangeHalfClosed">floatRangeHalfClosed()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_floatRangeOpen">floatRangeOpen()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_glob">glob()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_hostname">hostname()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_int">int()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_intRangeClosed">intRangeClosed()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_intRangeHalfClosed">intRangeHalfClosed()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_intRangeOpen">intRangeOpen()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_ip">ip()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_ipv4">ipv4()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_ipv6">ipv6()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_nonexistentFilename">nonexistentFilename()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_positiveFloat">positiveFloat()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_positiveInt">positiveInt()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_roundedFloat">roundedFloat()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_roundedInt">roundedInt()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_summarizeOptions">summarizeOptions()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_time">time()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_timeStamp">timeStamp()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_unsignedFloat">unsignedFloat()</a></li>
-                                            <li class=""><a href="classes/JDWX-Param-Parse.html#method_unsignedInt">unsignedInt()</a></li>
-                                    </ul>
-            </li>
-                    </ul>
-    </section>
-
-                </section>
-                            </div>
-            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -3472,6 +3544,7 @@ such as 'true', 'yes', 'on', 'false', 'no', 'off' (case-insensitive).</p>
         </section>
     </section>
 </section>
+            </div>
         </div>
         <a href="classes/JDWX-Param-Parse.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 
