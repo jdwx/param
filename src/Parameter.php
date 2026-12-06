@@ -12,7 +12,6 @@ use JsonException;
 use LogicException;
 use OutOfBoundsException;
 use Stringable;
-use TypeError;
 
 
 /**
@@ -116,7 +115,7 @@ class Parameter implements IParameter, Stringable {
      * String representation of the parameter.
      *
      * @return string The parameter value as a string
-     * @throws TypeError If the parameter is not a string
+     * @throws ParameterTypeError If the parameter is not a string
      */
     public function __toString() : string {
         if ( $this->isArray() ) {
@@ -131,13 +130,13 @@ class Parameter implements IParameter, Stringable {
      *
      * @param string|null $i_nstError Optional custom error message
      * @return mixed[] The parameter value as an array
-     * @throws TypeError If the parameter is not an array
+     * @throws ParameterTypeError If the parameter is not an array
      */
     public function asArray( ?string $i_nstError = null ) : array {
         if ( is_array( $this->xValue ) ) {
             return $this->xValue;
         }
-        throw new TypeError( $i_nstError ?? 'Parameter is not an array.' );
+        throw new ParameterTypeError( $i_nstError ?? 'Parameter is not an array.' );
     }
 
 
@@ -145,7 +144,7 @@ class Parameter implements IParameter, Stringable {
      * Converts the parameter to an array or returns null.
      *
      * @return mixed[]|null The parameter value as an array, or null if the parameter is null
-     * @throws TypeError If the parameter is neither an array nor null
+     * @throws ParameterTypeError If the parameter is neither an array nor null
      */
     public function asArrayOrNull() : ?array {
         if ( $this->isNull() ) {
@@ -160,7 +159,7 @@ class Parameter implements IParameter, Stringable {
      * this *does not* unwrap nested IParameter objects. (See asArrayRecursive).
      *
      * @return mixed[]|string The parameter value as an array if it's an array, otherwise as a string
-     * @throws TypeError If the parameter is neither an array nor convertible to string
+     * @throws ParameterTypeError If the parameter is neither an array nor convertible to string
      */
     public function asArrayOrString() : array|string {
         if ( is_array( $this->xValue ) ) {
@@ -175,7 +174,7 @@ class Parameter implements IParameter, Stringable {
      *
      * @param string|null $i_nstError Optional custom error message
      * @return mixed[] The parameter value as an array with all IParameter objects converted to their values
-     * @throws TypeError If the parameter is not an array
+     * @throws ParameterTypeError If the parameter is not an array
      */
     public function asArrayRecursive( ?string $i_nstError = null ) : array {
         return self::unwrap( $this->asArray( $i_nstError ) );
@@ -186,7 +185,7 @@ class Parameter implements IParameter, Stringable {
      * Converts the parameter to a recursively unwrapped array or returns null.
      *
      * @return mixed[]|null The recursively unwrapped array, or null if the parameter is null
-     * @throws TypeError If the parameter is neither an array nor null
+     * @throws ParameterTypeError If the parameter is neither an array nor null
      */
     public function asArrayRecursiveOrNull() : ?array {
         if ( $this->isNull() ) {
@@ -200,7 +199,7 @@ class Parameter implements IParameter, Stringable {
      * Returns the parameter as either a recursively unwrapped array or string.
      *
      * @return mixed[]|string The recursively unwrapped array if it's an array, otherwise as a string
-     * @throws TypeError If the parameter is neither an array nor convertible to string
+     * @throws ParameterTypeError If the parameter is neither an array nor convertible to string
      */
     public function asArrayRecursiveOrString() : array|string {
         if ( is_array( $this->xValue ) ) {
@@ -1075,13 +1074,13 @@ class Parameter implements IParameter, Stringable {
      * Returns the parameter value as a string.
      *
      * @return string The parameter value as a string
-     * @throws TypeError If the parameter is not a string (e.g., if it's an array)
+     * @throws ParameterTypeError If the parameter is not a string (e.g., if it's an array)
      */
     public function asString() : string {
         if ( is_string( $this->xValue ) ) {
             return $this->xValue;
         }
-        throw new TypeError( 'Parameter is not a string: ' . gettype( $this->xValue ) );
+        throw new ParameterTypeError( 'Parameter is not a string: ' . gettype( $this->xValue ) );
     }
 
 
@@ -1197,7 +1196,7 @@ class Parameter implements IParameter, Stringable {
      * Returns the current parameter during array iteration.
      *
      * @return Parameter The current parameter
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function current() : Parameter {
         $this->checkArray();
@@ -1221,7 +1220,7 @@ class Parameter implements IParameter, Stringable {
      *
      * @param int|string $key The key to check for
      * @return bool True if the key exists, false otherwise
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function has( int|string $key ) : bool {
         $this->checkArray();
@@ -1236,7 +1235,7 @@ class Parameter implements IParameter, Stringable {
      * @param int|string          $key     The array key to access
      * @param mixed[]|string|null $default The default value if the key doesn't exist
      * @return Parameter A Parameter containing either the key's value or the default
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function indexOrDefault( int|string $key, array|string|null $default ) : self {
         $x = $this->indexOrNull( $key );
@@ -1252,7 +1251,7 @@ class Parameter implements IParameter, Stringable {
      *
      * @param int|string $key The array key to access
      * @return Parameter|null A Parameter for the key's value, or null if the key doesn't exist
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function indexOrNull( int|string $key ) : ?Parameter {
         if ( ! $this->has( $key ) ) {
@@ -1433,7 +1432,7 @@ class Parameter implements IParameter, Stringable {
      * Returns the current key during array iteration.
      *
      * @return int|string The current array key
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function key() : int|string {
         $this->checkArray();
@@ -1457,7 +1456,7 @@ class Parameter implements IParameter, Stringable {
      * Advances the internal pointer during array iteration.
      *
      * @return void
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function next() : void {
         $this->checkArray();
@@ -1472,7 +1471,7 @@ class Parameter implements IParameter, Stringable {
      * @param mixed $offset The offset to check (must be int or string)
      * @return bool True if the offset exists, false otherwise
      * @throws InvalidArgumentException If the offset is not an integer or string
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function offsetExists( mixed $offset ) : bool {
         if ( ! is_int( $offset ) && ! is_string( $offset ) ) {
@@ -1490,7 +1489,7 @@ class Parameter implements IParameter, Stringable {
      * @return Parameter The parameter at the specified offset
      * @throws InvalidArgumentException If the offset is not an integer or string
      * @throws OutOfBoundsException If the offset does not exist
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function offsetGet( mixed $offset ) : self {
         if ( ! is_int( $offset ) && ! is_string( $offset ) ) {
@@ -1539,7 +1538,7 @@ class Parameter implements IParameter, Stringable {
      * Resets the internal pointer to the beginning during array iteration.
      *
      * @return void
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function rewind() : void {
         $this->checkArray();
@@ -1551,7 +1550,7 @@ class Parameter implements IParameter, Stringable {
      * Checks if the current position is valid during array iteration.
      *
      * @return bool True if the current position is valid, false otherwise
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     public function valid() : bool {
         $this->checkArray();
@@ -1671,11 +1670,11 @@ class Parameter implements IParameter, Stringable {
      * Validates that this parameter contains an array value.
      *
      * @return void
-     * @throws TypeError If this parameter is not an array
+     * @throws ParameterTypeError If this parameter is not an array
      */
     private function checkArray() : void {
         if ( ! is_array( $this->xValue ) ) {
-            throw new TypeError( 'Parameter is not an array.' );
+            throw new ParameterTypeError( 'Parameter is not an array.' );
         }
     }
 
